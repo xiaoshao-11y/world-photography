@@ -2,21 +2,43 @@
 
 本书为〔美〕内奥米·罗森布拉姆《A World History of Photography》第四版中文版(中国摄影出版社出版)的逐章详细阐述整理。
 
-## 站点内容
+## 🌐 在线访问
 
-- `index.html` — 目录页(十二章节卡片 + 辅文/总览入口)
+已在 GitHub Pages 部署上线:
+
+**<https://xiaoshao-11y.github.io/world-photography/>**
+
+- 首页:居中书名 + 书籍封面 + 章节目录卡片
+- 12 个章节页:章内导览、引语、小节详解、图版选页
+- 支持搜索引擎收录(`sitemap.xml`/`robots.txt` 已配置)
+
+## 📦 部署方式
+
+- 托管:GitHub Pages(`Deploy from a branch → main → /(root)`)
+- 仓库:git@github.com:xiaoshao-11y/world-photography.git
+- 全静态页面,无外部依赖;更新文件推送后 1–2 分钟自动生效
+
+## 🔄 更新流程
+
+1. 修改/新增 `world-photography` 目录下的文件(HTML、图片等);
+2. 两种推送方式任选:
+   - 双击仓库根目录的 `推送更新.bat`(自动 `add → commit → push`);
+   - 或手动执行 `git add -A && git commit -m "…" && git push`;
+3. 等待 1–2 分钟,GitHub Pages 自动重新构建,访问上述网址查看效果。
+4. 换电脑时 `git clone` 仓库后按同样流程修改推送;本机偶尔 `git pull` 拉取他人/他机的改动。
+
+## 📄 站点内容
+
+- `index.html` — 目录页(居中书名 + 封面 + 十二章节卡片 + 辅文/总览入口)
 - `ch01.html` ~ `ch12.html` — 每章一个页面:章首引语、小节结构、关键人物与作品(附书页页码与图号)、技术简史/人物小传/专题照片集专节、本章小结、节选自原书的图版页
 - `appendix.html` — 前后辅文(致中国读者、序、后记、编后记)
 - `overview.html` — 全书结构与各章节内容归纳总览
-- `images/` — 每章 6 张图版(自原书扫描)
+- `images/` — 每章 6 张图版(自原书扫描)及封面图
+- `sitemap.xml` / `robots.txt` — 搜索引擎收录配置
 
 页码均为中文版书页页码(书页 = PDF 页 − 2)。
 
-## 本地浏览
-
-直接双击 `index.html` 即可;页面间相互链接,亦可整站部署到 GitHub Pages / Netlify 等静态托管。
-
-## 目录
+## 📖 章节目录
 
 | 章 | 标题 | 书页 |
 |---|---|---|
