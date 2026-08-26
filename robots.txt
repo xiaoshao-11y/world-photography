@@ -1,0 +1,5 @@
+https://xiaoshao-11y.github.io/world-photography/
+User-agent: *
+Allow: /
+
+Sitemap: https://xiaoshao-11y.github.io/world-photography/sitemap.xml
