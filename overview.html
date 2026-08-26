@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>总览:全书结构及各章节内容归纳 · 世界摄影史(第四版)各章详细阐述</title>
+<style>
+:root{--ink:#26241f;--mut:#8a867c;--line:#e6e1d5;--line2:#efece3;--bg:#fbfaf7;--paper:#ffffff;
+     --accent:#8a6d3b;--accent-soft:#f3eee2;--head:#4b3d23;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font-family:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",Georgia,serif;
+ line-height:1.95;font-size:16.5px;letter-spacing:.012em;}
+.wrap{max-width:820px;margin:0 auto;padding:2.4rem 1.5rem 4.5rem;}
+/* ---------- 顶部导航 ---------- */
+nav.top{position:sticky;top:0;background:rgba(251,250,247,.97);backdrop-filter:blur(4px);
+ border-bottom:1px solid var(--line);padding:.5rem 1rem;display:flex;gap:.5rem;
+ justify-content:space-between;align-items:center;font-size:.9rem;
+ font-family:"Microsoft YaHei","PingFang SC",sans-serif;z-index:9;}
+nav.top .navlink{color:var(--accent);text-decoration:none;padding:.12rem .55rem;border-radius:5px;white-space:nowrap}
+nav.top .navlink:hover{background:var(--accent-soft)}
+nav.top .mid{color:var(--mut);font-size:.85rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* ---------- 章标题 ---------- */
+h1{font-size:1.62rem;margin:2.8rem 0 .6rem;line-height:1.5;color:var(--head);}
+h1 .ch-no{display:inline-block;background:var(--accent);color:#fff;font-size:.82rem;font-weight:normal;
+ border-radius:4px;padding:.1rem .55rem;margin-right:.55rem;vertical-align:.16em;
+ font-family:"Microsoft YaHei","PingFang SC",sans-serif;letter-spacing:.05em;}
+h1 .ch-range{display:block;font-size:.88rem;color:var(--mut);font-weight:normal;margin-top:.35rem;}
+.subtitle-line{margin:0 0 1.6rem;font-size:.93rem;color:var(--mut);}
+/* ---------- 章内小节目录 ---------- */
+.toc{border:1px solid var(--line);border-radius:10px;background:linear-gradient(180deg,#fffdf8,#faf7f0);
+ padding:.9rem 1.2rem 1rem;margin:1.2rem 0 2rem;box-shadow:0 1px 5px rgba(90,70,30,.05);}
+.toc .toc-head{display:flex;align-items:center;gap:.55rem;margin-bottom:.65rem;padding-bottom:.55rem;
+ border-bottom:1px solid var(--line);font-family:"Microsoft YaHei","PingFang SC",sans-serif;}
+.toc .toc-head::before{content:"▤";color:var(--accent);font-size:1rem;}
+.toc .toc-head b{font-size:.92rem;color:var(--accent);letter-spacing:.22em;font-weight:600;}
+.toc .toc-head .hint{margin-left:auto;color:#b3ac9c;font-size:.76rem;letter-spacing:.08em;}
+.toc ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));
+ column-gap:1.4rem;row-gap:.1rem;}
+.toc li{margin:0;line-height:1.6;}
+.toc li a{display:flex;align-items:baseline;gap:.55rem;color:#55503f;text-decoration:none;
+ border-radius:5px;padding:.18rem .45rem .18rem .3rem;line-height:1.45;}
+.toc li a:hover{background:var(--accent-soft);color:var(--accent);}
+.toc .tno{color:var(--accent);font-weight:600;font-size:.84rem;min-width:2.6em;letter-spacing:.02em;}
+.toc .ttl{font-size:.9rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+/* ---------- 章尾小结 ---------- */
+h2.fin{display:flex;align-items:center;gap:.7rem;margin:3rem 0 1rem;border:none;background:none;padding:0;
+ font-size:1.05rem;color:var(--accent);}
+h2.fin::before{content:"◆";font-size:.95rem;}
+h2.fin::after{content:"";flex:1;border-top:1px solid var(--line);}
+h2.fin .secno{display:none;}
+/* ---------- 小节标题 ---------- */
+h2{font-size:1.14rem;margin:2.5rem 0 .8rem;padding:.32rem 0 .32rem .7rem;color:var(--head);
+ border-left:4px solid var(--accent);background:linear-gradient(90deg,var(--accent-soft),transparent 72%);
+ border-radius:0 6px 6px 0;line-height:1.45;scroll-margin-top:60px;}
+h2 .secno{color:var(--accent);font-weight:700;margin-right:.4rem;}
+h3{font-size:1.02rem;margin:1.8rem 0 .6rem;color:var(--head);scroll-margin-top:60px;}
+/* ---------- 正文 ---------- */
+p{margin:.62em 0;text-align:justify;text-indent:2em;}
+li p,li{text-indent:0;}
+ul,ol{margin:.55rem 0;padding-left:1.35rem}
+li{margin:.3rem 0;text-align:justify}
+blockquote{margin:1.15rem 0 1.5rem;padding:.85rem 1.35rem .95rem;border:1px solid var(--line);
+ border-left:5px solid var(--accent);background:var(--accent-soft);border-radius:4px 10px 10px 4px;color:#4d4636;}
+blockquote p{margin:.35rem 0;text-indent:0;font-size:.98rem;}
+blockquote .q-src{display:block;margin-top:.5rem;font-size:.86rem;color:var(--mut);text-align:right;}
+/* ---------- 标注弱化: 图号 / 页码 ---------- */
+.fig{color:var(--accent);font-weight:600;font-size:.92em;white-space:nowrap;}
+.pgm{color:var(--mut);font-size:.88em;white-space:nowrap;}
+strong{color:#3c3320;font-weight:600;}
+code{background:var(--line2);padding:.06rem .28rem;border-radius:3px;font-size:.9em;}
+hr.sep{border:none;border-top:1px dashed var(--line);margin:2rem 0}
+/* ---------- 表格 ---------- */
+table{border-collapse:collapse;margin:1.1rem 0;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.45rem .65rem;text-align:left;vertical-align:top}
+th{background:var(--accent-soft);color:var(--head)}
+/* ---------- 图版 ---------- */
+h2.plates-h{margin-top:3rem}
+.plates{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.15rem;margin:1rem 0 .5rem;}
+figure{margin:0;text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:.6rem .6rem .75rem;}
+figure img{max-width:100%;height:auto;border-radius:4px;display:block;margin:0 auto;}
+figcaption{color:var(--mut);font-size:.83rem;line-height:1.65;margin-top:.5rem;text-align:left;text-indent:0;}
+figcaption .pg-mark{display:block;color:var(--accent);font-size:.78rem;margin-bottom:.15rem;}
+@media(max-width:600px){.plates{grid-template-columns:1fr}.wrap{padding:1.4rem .9rem 3rem}}
+/* ---------- 页脚 ---------- */
+footer{margin-top:3.2rem;border-top:1px solid var(--line);padding-top:1rem;color:var(--mut);
+ font-size:.86rem;font-family:"Microsoft YaHei","PingFang SC",sans-serif;line-height:1.8;text-indent:0;}
+/* ---------- 目录页卡片 ---------- */
+.cards{list-style:none;padding:0;margin:1.2rem 0}
+.cards li{border:1px solid var(--line);border-radius:9px;margin:.6rem 0;background:var(--paper);overflow:hidden}
+.cards a{display:block;padding:.75rem 1.05rem;text-decoration:none;color:var(--ink);}
+.cards a:hover{background:var(--accent-soft)}
+.cards .pill{display:inline-block;background:var(--accent);color:#fff;border-radius:4px;padding:.08rem .5rem;
+ font-size:.78rem;margin-right:.5rem;font-family:"Microsoft YaHei","PingFang SC",sans-serif;}
+.cards .pg{color:var(--mut);font-size:.85rem;float:right;margin-top:.18rem;}
+.cards .desc{display:block;color:var(--mut);font-size:.82rem;margin-top:.12rem;text-indent:0;}
+</style></head>
+<body>
+<nav class="top"><a class="navlink" href="index.html">← 目录</a>
+<span class="mid">总览:全书结构及各章节内容归纳</span>
+<a class="navlink" href="ch01.html">第一章 →</a></nav>
+<div class="wrap">
+<h1>总览:全书结构及各章节内容归纳</h1>
+<h2 id="s1">《世界摄影史》(第四版)全章节内容整理</h2>
+<blockquote>原书:〔美〕内奥米·罗森布拉姆(Naomi Rosenblum)《A World History of Photography》
+版本:第四版中文版,中国摄影出版社出版(入选"十二五"国家重点出版物出版规划项目)
+本整理依据:扫描版 PDF(723 页)逐页 OCR 与视觉识别;页码均为中文版书页页码</blockquote>
+<hr class="sep">
+<h2 id="s2">目录</h2>
+<ul><li>一、全书基本情况与编排体例</li>
+<li>二、全书章节结构总览(含页码)</li>
+<li>三、各章节内容归纳</li>
+<li>第一章 早期:技术、视野、使用者 1839—1875</li>
+<li>第二章 肖像摄影盛行的年代 1839—1890</li>
+<li>第三章 纪实摄影:风光和建筑 1839—1890</li>
+<li>第四章 纪实摄影:题材和事件 1839—1890</li>
+<li>第五章 摄影和艺术:第一阶段 1839—1890</li>
+<li>第六章 新技术、新视野、新用户 1875—1925</li>
+<li>第七章 艺术摄影:摄影的另一个世界 1890—1920</li>
+<li>第八章 纪实摄影:至 1945 年的社会面面观</li>
+<li>第九章 艺术、摄影与现代主义 1920—1945</li>
+<li>第十章 文字与图片:印刷媒体上的照片 1920—1980</li>
+<li>第十一章 如实的影像:1950 年以来的摄影</li>
+<li>第十二章 操作与色彩:1950 年以来的摄影</li>
+<li>四、附录与全书收尾部分</li>
+<li>五、第一章详细阐述</li>
+<li>附:整理说明</li></ul>
+<hr class="sep">
+<h2 id="s3">一、全书基本情况与编排体例</h2>
+<table><thead><tr><th>项目</th><th>内容</th></tr></thead><tbody><tr><td>书名</td><td>《世界摄影史》(A World History of Photography)</td></tr><tr><td>作者</td><td>内奥米·罗森布拉姆(Naomi Rosenblum),美国独立策展人、摄影史学者,原版首版于 1984 年</td></tr><tr><td>版本</td><td>第四版中文版(2004 年引进第 3 版,后改译第 4 版),约 721 页,插<span class="fig">图800</span> 余幅</td></tr><tr><td>编排逻辑</td><td>以时间为序,围绕主题(肖像、纪实、风光、艺术、印刷媒体等)组织章节;兼顾全球视野,不仅限于欧美,还涉及日本、中国、拉美、非洲等地区</td></tr><tr><td>特色体例</td><td>① <strong>人物小传</strong>:每章(或相关章节)末附代表人物传记;② <strong>技术简史 ×3</strong>:把技术细节从叙事中抽离,置于相应历史时期末尾(第一部分在第四章、第二部分在第九章、第三部分在第十一章后);③ <strong>专题照片集 ×6</strong>(当代画廊、西部风光、彩色摄影作品、揭露不公、机器、林肯刺杀者);④ 叙述中穿插大量图版与图片说明</td></tr></tbody></table>
+<p><strong>全书目录结构</strong>(依据中译本目录页转录):</p>
+<p><code>`</code> 致中国读者 8 序 9 第一章 早期:技术、视野、使用者 1839—1875 ················ 14 第二章 肖像摄影盛行的年代 1839—1890 ····················· 38 当代画廊——19世纪肖像摄影中的面孔和人物 ············· 84 第三章 纪实摄影:风光和建筑 1839—1890 ···················· 94 西部风光——自然的和人工的 ····························· 144 第四章 纪实摄影:题材和事件 1839—1890 ···················· 152 技术简史:第一部分 ······································· 190 19世纪新闻摄影的先驱——林肯刺杀者的死刑 ·············· 198 第五章 摄影和艺术:第一阶段 1839—1890 ···················· 204 第六章 新技术、新视野、新用户 1875—1925 ················· 240 彩色摄影作品的起源 ······································ 276 第七章 艺术摄影:摄影的另一个世界 1890—1920 ············· 292 第八章 纪实摄影:至1945年的社会面面观 ···················· 336 揭露不公:相机与社会问题 ································ 380 第九章 艺术、摄影与现代主义 1920—1945 ··················· 388 技术简史:第二部分 ······································· 438 机器:工业精神的符号 ····································· 450 第十章 文字与图片:印刷媒体上的照片 1920—1980 ············ 458 第十一章 如实的影像:1950年以来的摄影 ···················· 512 第十二章 操作与色彩:1950年以来的摄影 ···················· 564 技术简史:第三部分 ······································· 624 后记 632 / 注释 634 / 摄影年表 655 / 术语表 665 参考书目 672 / 索引 690 / 编后记 718 <code>`</code></p>
+<hr class="sep">
+<h2 id="s4">二、全书章节结构总览(含页码)</h2>
+<table><thead><tr><th>章节</th><th>标题</th><th>书页</th><th>篇幅</th></tr></thead><tbody><tr><td>前辅文</td><td>致中国读者、序(含"关于插图")</td><td>8–13</td><td>6 页</td></tr><tr><td>第一章</td><td>早期:技术、视野、使用者 1839—1875</td><td>14–37</td><td>24 页</td></tr><tr><td>第二章</td><td>肖像摄影盛行的年代 1839—1890</td><td>38–93</td><td>56 页</td></tr><tr><td>第三章</td><td>纪实摄影:风光和建筑 1839—1890</td><td>94–151</td><td>58 页</td></tr><tr><td>第四章</td><td>纪实摄影:题材和事件 1839—1890</td><td>152–203</td><td>52 页</td></tr><tr><td>第五章</td><td>摄影和艺术:第一阶段 1839—1890</td><td>204–239</td><td>36 页</td></tr><tr><td>第六章</td><td>新技术、新视野、新用户 1875—1925</td><td>240–291</td><td>52 页</td></tr><tr><td>第七章</td><td>艺术摄影:摄影的另一个世界 1890—1920</td><td>292–335</td><td>44 页</td></tr><tr><td>第八章</td><td>纪实摄影:至 1945 年的社会面面观</td><td>336–387</td><td>52 页</td></tr><tr><td>第九章</td><td>艺术、摄影与现代主义 1920—1945</td><td>388–457</td><td>70 页</td></tr><tr><td>第十章</td><td>文字与图片:印刷媒体上的照片 1920—1980</td><td>458–511</td><td>54 页</td></tr><tr><td>第十一章</td><td>如实的影像:1950 年以来的摄影</td><td>512–563</td><td>52 页</td></tr><tr><td>第十二章</td><td>操作与色彩:1950 年以来的摄影</td><td>564–631</td><td>68 页</td></tr><tr><td>后辅文</td><td>后记、注释、摄影年表、术语表、参考书目、索引、编后记</td><td>632–721</td><td>90 页</td></tr></tbody></table>
+<hr class="sep">
+<h2 id="s5">三、各章节内容归纳</h2>
+<h3>第一章 早期:技术、视野、使用者 1839—1875(第 14–37 页)</h3>
+<p>摄影术发明的全过程与时代土壤。</p>
+<ul><li><strong>1839 年的双重宣告</strong>:伦敦公布塔尔博特的"光绘成像/卡罗式摄影法"(负-正法),巴黎公布达盖尔式摄影法(金属版直接正像);作者指出,当时受追捧的是达盖尔法,而"直到数字影像产生前,塔尔博特法为摄影的实质性发展奠定了基础"。</li>
+<li><strong>时代背景</strong>:文艺复兴以来的透视法与镜箱(camera obscura)传统、写实主义诉求、启蒙运动与工业革命、中产阶级壮大与艺术赞助转移,共同准备了摄影的诞生条件。</li>
+<li><strong>达盖尔式摄影法</strong>:尼埃普斯的日光摄影法前史与《在勒格拉斯的窗外景色》(现存最早照片);阿拉戈推动法国政府收购;1839 年 8 月 19 日公开宣布;"达盖尔法摄影的狂热"及其在欧洲各国的传播;美国(摩尔斯、德雷珀、古朗、普拉姆、兰根海姆兄弟、惠普尔拍月球)的迅速商业化与独特忠诚。</li>
+<li><strong>卡罗式摄影法</strong>:塔尔博特的实验历程(1835 年拉科克修道院花格窗负片);赫歇尔贡献"摄影""负像/正像"术语与海波定影;潜影发现使曝光缩短到 30 秒;专利之争;《自然的画笔》(1844–1846)等早期出版物;苏格兰希尔与亚当森的合作。</li>
+<li><strong>纸基照片的其他发展</strong>:贝亚尔独立发明遭压制(《溺水者自画像》);布兰夸特-埃夫拉尔改进工艺与首家摄影印刷厂;勒·格雷上蜡负片法。</li>
+<li><strong>玻璃版与火棉胶</strong>:蛋白玻璃版(1847)→ 阿彻火棉胶湿版(1850),开启商业肖像与风景出版新纪元;塔尔博特 1855 年放弃专利。</li>
+<li><strong>印相工艺</strong>:蛋白照片、碳素印相、珂罗版、伍德伯里制版法;褪色问题的研究与解决。</li>
+<li><strong>立体照片与立体镜</strong>:双目立体观看的普及,被称为"19 世纪的电视"(霍姆斯推广)。</li>
+<li><strong>章末人物小传</strong>:达盖尔(1787–1851)、塔尔博特(1800–1877)。</li></ul>
+<blockquote>本章详细阐述见下文「五、第一章详细阐述」。</blockquote>
+<h3>第二章 肖像摄影盛行的年代 1839—1890(第 38–93 页)</h3>
+<p>摄影与肖像的天然结合,以及肖像摄影的商业化、艺术化进程。</p>
+<ul><li><strong>摄影术前的肖像传统</strong>:袖珍肖像、人像剪影、肖像描摹仪(physionotrace);"肖像应揭示人物内心"的观念(拉瓦特 1789 年《论相面术》)延续至摄影时代。</li>
+<li><strong>达盖尔式摄影法肖像</strong>:早期曝光需 15 分钟→改进(小型相机、更小底版、佩兹伐镜头等)缩短至约 2 分钟;法国、英国、美国的肖像工作室纷纷涌现;美国肖像缺乏欧洲式的修饰细节,风格受本土肖像画影响。</li>
+<li><strong>纸基肖像:卡罗式摄影法</strong>:柔软画意风格,希尔与亚当森(爱丁堡,1843 年起)的合作被誉为摄影史上最具表现力的肖像作品之一。</li>
+<li><strong>纸基肖像:火棉胶湿版与蛋白工艺</strong>:商业肖像的主力;安布罗式摄影法(ambrotype,玻璃负片衬黑底成"正像")与锡版摄影法(tintype,便宜、便于内战士兵携带)。</li>
+<li><strong>名片格式肖像与名人肖像</strong>:迪斯德里(1854 年专利)开创名片格式肖像(carte-de-visite),可廉价复制、成册交换,"名人肖像"风靡欧美(王室、名人、演员);推动摄影的大众化。</li>
+<li><strong>肖像摄影的艺术化</strong>:卡梅隆(Julia Margaret Cameron)的柔焦艺术肖像(《亚瑟王传奇》照片插图)、纳达尔(Nadar)的名人肖像与摄影工作室;纳达尔人物小传。</li>
+<li><strong>章内照片集「当代画廊——19 世纪肖像摄影中的面孔和人物」(第 84–93 页)</strong>:法兰西第二帝国与第三共和国时期法国艺术家、文学家、政治家 241 幅肖像(1876–1894 年发表,伍德伯里式制版),作者包括伊特恩·卡加、纳达尔、托尔廷等约 28 位巴黎摄影师。</li></ul>
+<h3>第三章 纪实摄影:风光和建筑 1839—1890(第 94–151 页)</h3>
+<p>以"如实记录自然与人工造物"为目标的早期纪实摄影大类。</p>
+<ul><li><strong>题材特征</strong>:风光、建筑、地貌静止不动、易于接近,是早期摄影最热衷的题材;照片兼具"精确记录"与"艺术再现"双重功能。</li>
+<li><strong>达盖尔法风光摄影</strong>:适合建筑、逊于自然风光(拉斯金盛赞达盖尔法"非常接近事物本身");比米斯的新英格兰乡村、克洛泽尔的法国风光。</li>
+<li><strong>旅游与商业市场</strong>:尼亚加拉瀑布等名胜被反复拍摄(索思沃思与霍斯、巴比特、兰根海姆兄弟、韦奇、英格兰等);风光照片作为旅游纪念品销售。</li>
+<li><strong>考古与探险记录</strong>:卡塞伍德与斯蒂芬斯的尤卡坦玛雅遗址(绘画与照片结合);法国历史建筑记录计划(勒·格雷、勒塞克、费斯等);费斯《菲莱岛的入口》。</li>
+<li><strong>卡罗法风光</strong>:上蜡负片工艺(雷尼奥、勒·格雷)、芬顿等英国摄影师;蛋白印相与立体照片推动风景照片的出版与复制。</li>
+<li><strong>章内照片集「西部风光——自然的和人工的」(<span class="pgm">第144页</span>页起)</strong>:美国西部开发时期的风光摄影,含沃特金斯(加州水渠,1871)、迈布里奇(旧金山全景,1878)等作品。</li></ul>
+<h3>第四章 纪实摄影:题材和事件 1839—1890(第 152–203 页)</h3>
+<p>界定"纪实摄影"概念,展开 19 世纪纪实摄影的四大领域。</p>
+<ul><li><strong>概念界定</strong>:纪实摄影(documentation)指以记录和告知事实为本意的摄影;"照片所现即真实"的信念(霍姆斯、艾文斯);印刷媒体上的插图传统(便士杂志、伦敦新闻画报等)。</li>
+<li><strong>纪实摄影:工业化发展</strong>:水晶宫博览会及锡德纳姆重建过程的系统记录(德拉莫特);桥梁、铁路、城市改造等工程纪实。</li>
+<li><strong>战争与事件摄影</strong>:克里米亚战争、美国内战(布雷迪、加德纳、巴纳德、奥沙利文);新闻摄影先驱与"林肯刺杀者的死刑"(加德纳拍摄同谋者肖像)。</li>
+<li><strong>日常生活和民族风情</strong>:世界各地的风俗、人物与民族志记录。</li>
+<li><strong>科学、探险与旅行纪实</strong>。</li>
+<li><strong>「技术简史:第一部分」(第 190–197 页)</strong>:相机暗箱与光化学实验史(韦奇伍德、戴维)→ 尼埃普斯沥青法 → 达盖尔、塔尔博特工艺 → 火棉胶湿版;早期器材(相机类型、暗房帐篷);印相技术(蛋白、碳素、珂罗版、伍德伯里制版)。</li>
+<li><strong>照片集「19 世纪新闻摄影的先驱——林肯刺杀者的死刑」(<span class="pgm">第198页</span>页起)</strong>:加德纳 1865 年拍摄的刺杀林肯同谋者肖像系列。</li></ul>
+<h3>第五章 摄影和艺术:第一阶段 1839—1890(第 204–239 页)</h3>
+<p>"摄影是不是艺术"的观念史,以及摄影与绘画的第一次深度互动。</p>
+<ul><li><strong>三种立场</strong>:①机械复制不是艺术(画家与部分公众);②有辅助价值但不敌绘画;③与蚀刻版画同列、具有艺术价值。</li>
+<li><strong>画家们的反应</strong>:细密画家转行摄影(科伦等);安格尔被指"广义上的达盖尔法"式的肖像特征;德拉克洛瓦视摄影为"良师益友"(与杜流合作裸体研究照片);波德莱尔称摄影为"艺术和科学的谦卑奴仆";伊斯特莱克夫人《摄影》一文讨论"真相"—"现实"—"美感"。</li>
+<li><strong>摄影复制艺术品</strong>:让公众接触艺术品、提升品位,为艺术史学科创造条件(德拉罗什"绘画的末日"之说的反转)。</li>
+<li><strong>高艺术摄影(high art)</strong>:雷兰德《两种生活方式》、罗宾逊的合成照片;叙事、寓言与风俗照片。</li>
+<li><strong>美国的艺术摄影</strong>与<strong>自然主义(爱默生)</strong>理论登场,为画意摄影运动奠基。</li></ul>
+<h3>第六章 新技术、新视野、新用户 1875—1925(第 240–291 页)</h3>
+<p>摄影产业化的技术革命与用户群体的空前扩张。</p>
+<ul><li><strong>新材料</strong>:明胶干版、赛璐珞胶片;标准化生产;感光速度提升(正色材料)。</li>
+<li><strong>新设备</strong>:机背取景相机、手持反光相机、立体与全景设备、侦探相机;更快镜头、快门、测光表、闪光灯。</li>
+<li><strong>空中摄影</strong>:纳达尔 1858 年首次乘热气球拍摄、1868 年巴黎凯旋门鸟瞰;布莱克 1860 年拍摄波士顿;普法战争期间气球与信鸽传递影像。</li>
+<li><strong>运动摄影</strong>:迈布里奇、马雷、安许茨的连续动作摄影。</li>
+<li><strong>日常即时摄影(快照)</strong>与业余摄影市场;柯达式"按快门"理念的扩散。</li>
+<li><strong>人造光与闪光技术</strong>(镁光等)。</li>
+<li><strong>章内照片集「彩色摄影作品的起源」(<span class="pgm">第276页</span>页起)</strong>:从手工上色达盖尔法照片到蛋白照片手工上色,再到彩色实验工艺(含奥托克罗姆正片等早期彩色方法)。</li></ul>
+<h3>第七章 艺术摄影:摄影的另一个世界 1890—1920(第 292–335 页)</h3>
+<p>画意摄影(pictorialism)运动的全面展开。</p>
+<ul><li><strong>理念与实践</strong>:主张照片应追求美感;接受后期手工加工(树胶重铬酸盐印相、油墨颜料印相、凹版、相纸上墨等"尊贵工艺")以保证作品的独特性与艺术性;对"毁灭性的设备"式大众快照的抵制。</li>
+<li><strong>自然主义脉络</strong>:爱默生理论的影响与争论;欧洲画意社团(连环会 Linked Ring 等)。</li>
+<li><strong>画意摄影在美国</strong>:施蒂格里茨、摄影分离派、"291 画廊"、《相机作品》杂志;斯泰肯、斯特兰德、科伯恩等。</li>
+<li><strong>章末人物小传</strong>:阿尔弗雷德·施蒂格里茨、克拉伦斯·H.怀特、海因里希·库恩。</li></ul>
+<h3>第八章 纪实摄影:至 1945 年的社会面面观(第 336–387 页)</h3>
+<p>社会纪实摄影从萌芽到成熟的五十年。</p>
+<ul><li><strong>概念辨析</strong>:"社会纪实摄影"的定义与"纪实风格"(纽霍尔);作品多以成组形式、配文字说明传播(幻灯片、画报、宣传册),而非画廊陈列。</li>
+<li><strong>早期社会纪实</strong>:希尔与亚当森 1845 年为苏格兰纽黑文渔民拍摄筹款照片(首次以社会公益为目的的摄影活动);劳动者影像从"类型"走向"个体"。</li>
+<li><strong>揭露与改革</strong>:20 世纪初美国"揭黑"报道、童工问题(刘易斯·海因);相机与社会问题的结合。</li>
+<li><strong>大萧条与新政摄影</strong>:移民安置局(FSA)摄影计划(斯特赖克主持,多萝西娅·兰格、罗斯坦、沃克·埃文斯等);政府资助的纪实计划与社会改革叙事。</li>
+<li><strong>章内照片集「揭露不公:相机与社会问题」(<span class="pgm">第380页</span>页起)</strong>:海因的童工照片(《煤矿做粉碎工的男孩》1911、《10 岁的纺纱工》)、W.尤金·史密斯的《水俣》(1972)等。</li></ul>
+<h3>第九章 艺术、摄影与现代主义 1920—1945(第 388–457 页)</h3>
+<p>两次世界大战之间摄影与先锋艺术的合流,现代主义摄影的高潮。</p>
+<ul><li><strong>无相机摄影(物影照片)</strong>:沙德图像(沙德,1918)、曼·雷图像(曼·雷,1921 起)、莫霍利-纳吉夫妇的"物影照片"工艺;达达与包豪斯语境。</li>
+<li><strong>新视觉运动</strong>:构成主义、超现实主义、包豪斯与德意志制造联盟的理念;非常规角度、特写、抽象、照片蒙太奇与拼贴;罗钦科、利西茨基、豪斯曼等;摄影作为"机器时代最佳视觉工具"。</li>
+<li><strong>美国的现代主义</strong>:斯特兰德;f/64 小组(韦斯顿、亚当斯、坎宁安、范·戴克等)的"直接摄影"与"预先可视化";工业题材(希勒、伯克-怀特);曼·雷的影响。</li>
+<li><strong>「技术简史:第二部分」(第 438–449 页)</strong>:相机小型化与多样化(侦探相机、枪形相机、手杖相机等)、快门与对焦技术、照相制版工艺。</li>
+<li><strong>章内照片集「机器:工业精神的符号」(<span class="pgm">第450页</span>页起)</strong>:斯泰肯《戈勒姆银器公司广告照片》(1930,《时尚》杂志)、斯坦纳《打字机键盘》(1921–22)等机器与工业主题作品。</li></ul>
+<h3>第十章 文字与图片:印刷媒体上的照片 1920—1980(第 458–511 页)</h3>
+<p>新闻摄影与图片杂志的黄金时代。</p>
+<ul><li><strong>印刷技术前提</strong>:半色调印刷使照片直接上刊;19 世纪 90 年代起画报杂志(美国画报、伦敦新闻画报、柏林画报等)版面革命(跨页、图片故事)。</li>
+<li><strong>新闻摄影先驱</strong>:赫尔(美西战争、日俄战争)、金瑟(1906 旧金山地震火灾)、卡萨索纳(墨西哥革命)、巴兹尼、尼科尔斯(布尔战争)等。</li>
+<li><strong>图片杂志的黄金时代</strong>:《生活》《观察》《图片快递》《巴黎竞赛》等周刊的兴起;图片代理机构与专题报道制度的成熟。</li>
+<li><strong>战地摄影</strong>:西班牙内战(卡帕《共和军战士之死》、西摩)、二战与战后冲突报道。</li>
+<li><strong>广告与时尚摄影</strong>:斯泰肯、穆雷、奥特布里奇、佩恩、布林等;杂志封面的图像生产。</li>
+<li><strong>摄影与政治宣传</strong>、国家意识形态建构的关系。</li>
+<li><strong>章末人物小传</strong>:亨利·卡蒂埃-布列松(决定性瞬间的倡导者)。</li></ul>
+<h3>第十一章 如实的影像:1950 年以来的摄影(第 512–563 页)</h3>
+<p>战后"如实摄影"传统的延续、裂变与国际化。</p>
+<ul><li><strong>战后美国</strong>:芝加哥设计学院(美国包豪斯)的卡拉汉、西斯金德;迈纳·怀特的隐喻式"如实"摄影与卡波尼格罗、布洛克等大画幅自然影像;退伍军人奖学金使大批新人进入摄影教育。</li>
+<li><strong>反叛与转向</strong>:罗伯特·弗兰克《美国人》(1955 前后)对传统纪实美学的冲击;新地志(New Topographics)与社会风景(弗里德兰德、维诺格兰德等);主观化、讽刺化的"新纪实"。</li>
+<li><strong>社会纪实持续</strong>:民权运动、移民、贫困、战争(越南)等题材;W.尤金·史密斯等。</li>
+<li><strong>国际视角</strong>:欧洲、拉丁美洲、远东的战后摄影;"日本和中国"专节(细江英公、筱山纪信、荒木经惟、南·戈尔丁与日本摄影师的合作、徐勇《雨中胡同》等中国当代摄影)。</li>
+<li><strong>制度变革</strong>:照片进入博物馆、画廊与艺术市场,成为可交易的艺术商品;摄影史与"出处"成为学术议题。</li></ul>
+<h3>第十二章 操作与色彩:1950 年以来的摄影(第 564–631 页)</h3>
+<p>与"如实"相对的"操作"传统,以及彩色摄影的新纪元。</p>
+<ul><li><strong>概念摄影与类型学</strong>:索恩曼的并置影像(否定唯一"决定性瞬间");鲁沙《洛杉矶的 34 个停车场》;贝歇夫妇的工业建筑类型学(与极简主义、勒维特的关联)。</li>
+<li><strong>序列与导演式叙事</strong>:杜安·迈克尔斯的有文字系列作品(受马格利特、弗兰克影响);斯莱、威姆斯等以拼贴与文字介入身份、政治议题。</li>
+<li><strong>舞台化与身体</strong>:闵奇恩、细江英公《蔷薇刑》、吉尔伯特与乔治等以身体与表演为媒介。</li>
+<li><strong>大型照片</strong>:阿维顿、马佩尔索普、辛迪·舍曼的大画幅作品;舍曼的自我装扮肖像。</li>
+<li><strong>彩色摄影的新纪元</strong>:迈耶罗维茨、斯蒂芬·肖尔、筱山纪信等的彩色实践;染料耦合印相、汽巴克罗姆等工艺;手工上色的回归。</li>
+<li><strong>后现代语境</strong>:克鲁格式的文字入图、波坦斯基的装置、"照片即用于剖析的文本"。</li>
+<li><strong>数字革命</strong>:扫描、电脑图像、全息实验;著作权、版权、真实性等新议题。</li>
+<li><strong>「技术简史:第三部分」(第 624–631 页)</strong>:双反相机(禄莱福来克斯,1928)、徕卡(1925)、康泰时 S(1949,首款五棱镜单反)、柯达傻瓜机;彩色胶卷与即显摄影(宝丽来);电子闪光;数字成像技术。</li></ul>
+<hr class="sep">
+<h2 id="s6">四、附录与全书收尾部分</h2>
+<table><thead><tr><th>部分</th><th>页码</th><th>内容</th></tr></thead><tbody><tr><td>后记</td><td>632–633</td><td>作者对"二战"后摄影多元化、后现代转向、照片成为商品、互联网传播与非洲摄影新貌的回顾</td></tr><tr><td>注释</td><td>634–654</td><td>12 章分章尾注,含大量文献出处</td></tr><tr><td>摄影年表</td><td>655–664</td><td>按年代(1840–2001)排列的大事与技术年表</td></tr><tr><td>术语表</td><td>665–671</td><td>工艺与概念术语解释(加色法、蓝晒法、干版、珂罗版、物影照片等,含中英对照)</td></tr><tr><td>参考书目</td><td>672–689</td><td>按主题分类的书目(含百科全书、专著与传记、通史等,保留原语种)</td></tr><tr><td>索引</td><td>690–717</td><td>人名、作品名、机构、术语混合索引</td></tr><tr><td>编后记</td><td>718–721</td><td>中译本引进始末:2004 年引进第 3 版,后因英文第 4 版修订而重新组织翻译;鲍昆审校第 4 版第一、二、九、十章及技术简史部分;张水澄、林少忠对"中国摄影"相关内容的贡献;编译体例说明</td></tr></tbody></table>
+<hr class="sep">
+<h2 id="s7">五、第一章详细阐述</h2>
+<h3>5.1 引言:1839 年的双重宣告与摄影诞生的历史必然性</h3>
+<p>章首引语——"发明创造的秘密何在?什么物质具有如此惊人的感光能力,不仅能让光线透过其身,还能保存光的影像?"——点出本章的双重主题:<strong>技术的诞生</strong>与<strong>时代的需求</strong>。</p>
+<p>1839 年,两项革命性技术分别在伦敦和巴黎公布,构成对"如何让镜箱中转瞬即逝的影像永久固定"这一古老挑战的两种不同回应:</p>
+<ul><li><strong>达盖尔式摄影法</strong>(巴黎):在一块金属版上产生唯一、不可复制、左右相反的单色影像,以发明者路易·雅克·芒代·达盖尔(Louis Jacques Mandé Daguerre)命名;</li>
+<li><strong>光绘成像/卡罗式摄影法</strong>(伦敦,塔尔博特):先在纸上获得负像,再经接触印相转成色调、空间关系正常的正像——即<strong>负-正法(negative-positive)</strong>,以威廉·亨利·福克斯·塔尔博特(William Henry Fox Talbot)命名。</li></ul>
+<p>作者特别指出一个反直觉的事实:当时举世轰动的是不可复制的达盖尔法,而"直到数字影像产生前,是塔尔博特法为摄影的实质性发展奠定了基础"。</p>
+<p>随后作者从文化与社会的角度解释"为什么摄影恰恰在此时诞生":</p>
+<ul><li>西方社会对"更精准、更直观地再现现实"的诉求可上溯至文艺复兴:15 世纪画家发明了透视绘画系统与镜箱(camera obscura),这两种手段一直沿用到 19 世纪;</li>
+<li>16 世纪以来的科学研究风气、启蒙运动与工业革命期间壮大的中产阶级,把写实主义推向高峰;</li>
+<li>风景画在 19 世纪初从宗教画的附属地位中独立(康斯太勃尔主张"绘画是一门科学",应被当作研究自然法则的手段);</li>
+<li>库尔贝的现实主义主张艺术"与时代同步",排斥旧历史主题,转向当代生活的平凡事物;</li>
+<li>随着贵族赞助衰落、中产阶级赞助兴起,廉价的雕版与平版画大量流通,而照片以更准确、更便宜的优势顺理成章地取代了手工复制品。</li></ul>
+<p>结论:摄影从诞生起就"满足了文化和社会的需求,这些需求是手工绘画所不能满足的";人们对摄影的热情与对"摄影提供真实信息"的认可,支撑了此后整个 19 世纪对摄影工艺与功能的持续改进。</p>
+<h3>5.2 达盖尔式摄影法:法国政府的收购与"摄影狂热"</h3>
+<p><strong>前史</strong>。尼埃普斯(Joseph Nicéphore Niépce)自 1820 年代起实验"日光摄影法"(heliography),1827 年前后以约 8 小时曝光在沥青涂布的锡版上拍出《在勒格拉斯的窗外景色》——现存最早的照片;1829 年尼埃普斯与达盖尔签约合作,1833 年尼埃普斯去世后,达盖尔独力完善工艺。</p>
+<p><strong>达盖尔其人</strong>。他原是舞台布景师与"透视画馆"(Diorama,1822 年开张的大型幻象景观娱乐,1839 年被大火焚毁)的创办者,深谙推广之道——"推广技巧和其内在价值都同等重要"。</p>
+<p><strong>公布经过</strong>。1839 年 1 月法国科学院公告;天文学家兼议员阿拉戈(François Arago)说服法国政府出资收购;1839 年 8 月 19 日,阿拉戈在科学院与艺术院联席会议上正式公布。工艺要点:碘蒸气敏化的镀银铜版曝光→汞蒸气显影→盐溶液或海波定影。法国宣称"捐赠给世界",但英法等国使用者实际须向代理商购买特许权——这背后是英法争夺科学与经济霸权的时代背景。</p>
+<p><strong>工艺局限</strong>。曝光需 5–60 分钟,无法拍摄运动中的人物(达盖尔 1838 年《圣殿大道》中街上空无一人,只有一位静止的路人留下身影);影像左右颠倒、不可复制。</p>
+<p><strong>狂热传播</strong>。达盖尔手册头 3 个月售出 9000 册;吉鲁(Alphonse Giroux)在巴黎制造首批相机;谢瓦利埃兄弟、罗斯、佩兹伐等迅速提供消色差镜头;到 1839 年 12 月,法国报纸已称其为"达盖尔法摄影的狂热"(莫里塞的石版画即为写照)。葛罗男爵 1840 年为帕台农神庙拍下最早的古迹照片,并为照片中"曝光时毫未察觉的微妙细节"惊叹——<strong>细节清晰度从此成为达盖尔法摄影最吸引人的特征</strong>;伊森灵在德语地区推广手工上色与蚀刻画出版。</p>
+<p><strong>传向世界</strong>。英国(阿德莱德艺术馆展览,塔尔博特参观但未动手);德语世界(萨克斯把器材带回柏林、马丁在维也纳试拍、哈尔夫特拍摄柏林街景);意大利(罗马古迹摄影商业化的起点,苏西比受雇拍摄古罗马遗址);俄国与东欧(1845 年已有俄国摄影师展出高加索风景),但因缺乏稳定的中产阶级而未成气候——作者强调,只有英、法、美三个工业大国能支撑摄影的深度开发。</p>
+<p><strong>美国</strong>。画家兼电报发明人摩尔斯(Samuel F. B. Morse)的推崇带来第一批器材与手册;德雷珀合作教学(学生中有马修·布雷迪);法国代理商古朗(François Gouraud)携特许权赴美巡回演示;萨克斯顿 1839 年 10 月拍摄费城(美国最早之一),普拉姆拍摄《国会大厦》,兰根海姆兄弟拍摄费城街景;惠普尔尝试人造光与天文摄影,1851 年拍出月球照片。作者分析了美国人"忠诚"于达盖尔法长达 20 年的社会原因:移民社会、西进运动、崇尚实用科学、把照片视为"记忆之镜"式的现实镜像,以及与爱默生"非凡的自然之手"理念的契合。</p>
+<h3>5.3 卡罗式摄影法:负-正法的奠基与塔尔博特的贡献</h3>
+<p><strong>何以受冷遇</strong>。负-正法理论上可无限复制、便于携带,但 1839 年 2 月公布时被视为次要选项——早期卡罗法影像粗糙模糊(纸质纹理所致),负像转正操作复杂,且塔尔博特受英国专利制度束缚,得不到法国模式的国家支持。</p>
+<p><strong>塔尔博特其人</strong>。贵族出身,就读哈罗与剑桥,兴趣在数学与光学;1833 年意大利蜜月旅行中用明箱(camera lucida)绘制《梅尔齐别墅》时萌生"让影像自行固定"的念头;1834 年起用树叶、花边做"光绘成像"实验;1835 年夏用自制小相机拍下祖宅拉科克修道院的花格窗——现存最早的负片之一。</p>
+<p><strong>赫歇尔的科学贡献</strong>。天文学家约翰·赫歇尔(John Herschel)向两位发明者提供"海波"(硫代硫酸钠)定影知识,并创造"摄影"(photography)、"负像/正像"等沿用至今的术语,还发现铁盐蓝图(氰版)工艺,且无私地不申请专利。</p>
+<p><strong>关键突破</strong>。1840 年秋塔尔博特发现潜影显影法,曝光时间从约半小时缩短到 30 秒,肖像拍摄成为可能;1841 年申请专利,命名为卡罗式摄影法(源自希腊语"美丽");其四项专利(1841、1843、1849、1851)被批评"阻碍了英国摄影发展",但他本人并未从中获利。</p>
+<p><strong>推广与出版</strong>。1844–1846 年出版世界上第一部摄影图书《自然的画笔》(The Pencil of Nature),其中《开着的门》的色调与质地被誉为"精良制作令手工作品大为逊色";另有《苏格兰日光蚀刻法照片》(1844)与《西班牙艺术家年鉴》(首部以照片复制艺术品的图书);1848 年雷丁出版社因经营困难解散。</p>
+<p><strong>苏格兰分支</strong>。在布鲁斯特爵士支持下,化学家亚当森 1841 年于爱丁堡开设工作室,1843 年起与画家希尔合作拍摄的肖像,"至今仍被认为是摄影界最具表现力的作品之一"。</p>
+<h3>5.4 纸基照片的其他发展:贝亚尔、勒·格雷与干版前夜</h3>
+<ul><li><strong>贝亚尔(Hippolyte Bayard)</strong>:1839 年初独立发明直接正像纸基工艺,但受力捧达盖尔法的阿拉戈施压而被埋没;他拍摄《溺水者自画像》扮成自杀者,以抗议"被当权者剥夺荣耀";此后成为巴黎摄影界重要人物。</li>
+<li>塔尔博特在法国推广卡罗法失败(合作者马雷/巴萨诺侯爵能力不足);法国人一直等到 1847 年布兰夸特-埃夫拉尔(Blanquart-Evrard)宣布改进型纸基工艺——其里尔的印刷厂成为首家成功运营的摄影印刷工厂(存在 11 年,服务 12 种刊物)。</li>
+<li>画家出身的<strong>勒·格雷(Le Gray)</strong>1851 年提出上蜡负片法,是纸基照片最忠诚的捍卫者。</li>
+<li>德国(斯坦海尔、科贝尔,1839 年实验)与美国(波士顿知识精英、安东尼公司;兰根海姆兄弟购专利后破产)的纸基路线都以冷遇告终——美国公众对达盖尔法忠诚如故。</li></ul>
+<h3>5.5 玻璃版与火棉胶湿版:终结达盖尔时代的工艺革命</h3>
+<ul><li><strong>玻璃载体与蛋白版</strong>:为解决纸基不清晰、易褪色,1847 年出现蛋白作粘合剂的玻璃底版(惠普尔的透明玻璃片晶体照片 crystalotypes、兰根海姆兄弟的蛋白玻璃片 hyalotypes),也为立体照片与幻灯放映提供了材料。</li>
+<li><strong>阿彻的火棉胶湿版(1850)</strong>:雕刻家弗雷德里克·斯科特·阿彻(Frederick Scott Archer)发布"火棉胶湿版法"——玻璃板上涂布感光火棉胶,湿态曝光,曝光时间大幅缩短、影纹清晰锐利;代价是摄影师必须随身携带暗房现涂现冲。这一工艺"开启了全球商业肖像摄影、风景图片出版和爱好者创作的新纪元",也终结了塔尔博特的卡罗法专利诉讼。</li>
+<li>阿彻把技术无偿贡献世人(1857 年穷困而死),与塔尔博特护权形成鲜明对比;塔尔博特 1854 年宣称火棉胶亦在其专利之下,引发公愤并于 1855 年放弃全部摄影专利。</li>
+<li><strong>印相工艺的演进</strong>:蛋白照片(albumen print)伴随火棉胶成为 30 余年的标准印相工艺;针对其褪色问题,伦敦摄影协会与法国摄影协会设专门委员会研究;吕讷公爵 1856 年设立双项奖,催生波特万(Poitevin)的珂罗版(collotype)制版法与无银印相工艺;碳素印相法(庞顿发现重铬酸钾感光性、斯万简化碳素纸)与伍德伯里制版法(woodburytype)提供不褪色、可机械印刷的正像;但直到 1880 年代,蛋白纸仍是大众印相的主流。</li></ul>
+<h3>5.6 立体照片与立体镜:"19 世纪的电视"</h3>
+<ul><li><strong>原理</strong>:同一场景的两幅近似影像并排贴于卡纸,经双目镜观看产生纵深幻象;达盖尔金属版时代因反光而失败,火棉胶/蛋白时代才成熟。</li>
+<li><strong>产业</strong>:蒸汽机械大批量生产、流水线组装;在美国通过邮购与上门推销进入千家万户;题材包罗万象(风光、建筑、事件、各种职业、艺术品复制、逸闻配图),兼具教育、娱乐与宣传功能。</li>
+<li><strong>推广</strong>:1851 年水晶宫博览会首次公开展出,维多利亚女王公开支持;霍姆斯(Oliver Wendell Holmes)1859、1862 年在《大西洋月刊》两次撰文推崇,并设计廉价观看器。</li>
+<li><strong>评价</strong>:立体摄影在 19 世纪下半叶"扮演了类似今天电视机的角色";同时它体现的"形式脱离物质"理念,预告了摄影作为<strong>现实替代物</strong>的认知。</li></ul>
+<p><strong>本章收束</strong>:摄影的时代已经到来——25 年间主要技术难题被解决,商业开发集中于肖像与风景出版两大领域,一个拥有自身组织机构和出版物的摄影行业开始成形;"业余与专业、艺术与商业、记录与个人表达"之间的界限从一开始就是模糊的,并随照片影响力扩大而更加含混。</p>
+<h3>5.7 章末人物小传</h3>
+<ul><li><strong>达盖尔(1787–1851)</strong>:从建筑学徒、全景画助理到舞台设计师,1822 年创办透视画馆;1829 年与尼埃普斯合作,1833 年后独力完成达盖尔法;公布后几乎再无新发明,现存最早作品为 1837 年石膏面具静物;综观传世约 36 幅作品(葛先姆统计),很难说他拥有出众的风格洞察力,但其作品显示了对色调平衡与构图(对角线取景)的敏感。</li>
+<li><strong>塔尔博特(1800–1877)</strong>:启蒙运动的继承者、贵族学者;除发明负-正法摄影外还预言了摄影的多种用途("科学与艺术的结合,将促进二者的发展");1841 年注册卡罗式摄影法专利,拍摄约 600 张照片;晚年转向理论数学与语源学,为解读亚述楔形文字作出大量贡献;身后留下 7 部专著、50 余篇论文、12 项专利和 8 部亚述语文献的翻译——当然,还有"至今仍在使用"的照片制作工艺。</li></ul>
+<hr class="sep">
+<h2 id="s8">附:整理说明</h2>
+<ol><li>本整理基于扫描版 PDF(723 页)的逐页 OCR 与视觉识别:全书页眉扫描定位章节边界,目录页高精度转录获得章节页码,各章起始页正文提取归纳要点,第一章 24 页全文 OCR 用于详细阐述。</li>
+<li>个别外文人名、年份、作品名可能因扫描识别存在微小出入;页码均为中文版书页页码(书页 = PDF 页 − 2)。</li>
+<li>书中六个专题照片集、三篇技术简史、各章人物小传的位置已在相应章节中注明。</li></ol>
+<footer>
+<p>《世界摄影史》(第四版中文版)各章详细阐述 · 页码均为中文版书页页码(书页 = PDF 页 − 2) · 图版节选自原书扫描</p>
+<p><a href='index.html' style='color:var(--accent)'>← 上一章</a> · <a href="index.html" style="color:var(--accent)">返回目录</a> · <a href='ch01.html' style='color:var(--accent)'>下一章 →</a></p>
+</footer>
+</div></body></html>

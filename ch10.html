@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>文字与图片:印刷媒体上的照片 1920—1980 · 世界摄影史(第四版)各章详细阐述</title>
+<style>
+:root{--ink:#26241f;--mut:#8a867c;--line:#e6e1d5;--line2:#efece3;--bg:#fbfaf7;--paper:#ffffff;
+     --accent:#8a6d3b;--accent-soft:#f3eee2;--head:#4b3d23;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font-family:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",Georgia,serif;
+ line-height:1.95;font-size:16.5px;letter-spacing:.012em;}
+.wrap{max-width:820px;margin:0 auto;padding:2.4rem 1.5rem 4.5rem;}
+/* ---------- 顶部导航 ---------- */
+nav.top{position:sticky;top:0;background:rgba(251,250,247,.97);backdrop-filter:blur(4px);
+ border-bottom:1px solid var(--line);padding:.5rem 1rem;display:flex;gap:.5rem;
+ justify-content:space-between;align-items:center;font-size:.9rem;
+ font-family:"Microsoft YaHei","PingFang SC",sans-serif;z-index:9;}
+nav.top .navlink{color:var(--accent);text-decoration:none;padding:.12rem .55rem;border-radius:5px;white-space:nowrap}
+nav.top .navlink:hover{background:var(--accent-soft)}
+nav.top .mid{color:var(--mut);font-size:.85rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* ---------- 章标题 ---------- */
+h1{font-size:1.62rem;margin:2.8rem 0 .6rem;line-height:1.5;color:var(--head);}
+h1 .ch-no{display:inline-block;background:var(--accent);color:#fff;font-size:.82rem;font-weight:normal;
+ border-radius:4px;padding:.1rem .55rem;margin-right:.55rem;vertical-align:.16em;
+ font-family:"Microsoft YaHei","PingFang SC",sans-serif;letter-spacing:.05em;}
+h1 .ch-range{display:block;font-size:.88rem;color:var(--mut);font-weight:normal;margin-top:.35rem;}
+.subtitle-line{margin:0 0 1.6rem;font-size:.93rem;color:var(--mut);}
+/* ---------- 章内小节目录 ---------- */
+.toc{border:1px solid var(--line);border-radius:10px;background:linear-gradient(180deg,#fffdf8,#faf7f0);
+ padding:.9rem 1.2rem 1rem;margin:1.2rem 0 2rem;box-shadow:0 1px 5px rgba(90,70,30,.05);}
+.toc .toc-head{display:flex;align-items:center;gap:.55rem;margin-bottom:.65rem;padding-bottom:.55rem;
+ border-bottom:1px solid var(--line);font-family:"Microsoft YaHei","PingFang SC",sans-serif;}
+.toc .toc-head::before{content:"▤";color:var(--accent);font-size:1rem;}
+.toc .toc-head b{font-size:.92rem;color:var(--accent);letter-spacing:.22em;font-weight:600;}
+.toc .toc-head .hint{margin-left:auto;color:#b3ac9c;font-size:.76rem;letter-spacing:.08em;}
+.toc ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));
+ column-gap:1.4rem;row-gap:.1rem;}
+.toc li{margin:0;line-height:1.6;}
+.toc li a{display:flex;align-items:baseline;gap:.55rem;color:#55503f;text-decoration:none;
+ border-radius:5px;padding:.18rem .45rem .18rem .3rem;line-height:1.45;}
+.toc li a:hover{background:var(--accent-soft);color:var(--accent);}
+.toc .tno{color:var(--accent);font-weight:600;font-size:.84rem;min-width:2.6em;letter-spacing:.02em;}
+.toc .ttl{font-size:.9rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+/* ---------- 章尾小结 ---------- */
+h2.fin{display:flex;align-items:center;gap:.7rem;margin:3rem 0 1rem;border:none;background:none;padding:0;
+ font-size:1.05rem;color:var(--accent);}
+h2.fin::before{content:"◆";font-size:.95rem;}
+h2.fin::after{content:"";flex:1;border-top:1px solid var(--line);}
+h2.fin .secno{display:none;}
+/* ---------- 小节标题 ---------- */
+h2{font-size:1.14rem;margin:2.5rem 0 .8rem;padding:.32rem 0 .32rem .7rem;color:var(--head);
+ border-left:4px solid var(--accent);background:linear-gradient(90deg,var(--accent-soft),transparent 72%);
+ border-radius:0 6px 6px 0;line-height:1.45;scroll-margin-top:60px;}
+h2 .secno{color:var(--accent);font-weight:700;margin-right:.4rem;}
+h3{font-size:1.02rem;margin:1.8rem 0 .6rem;color:var(--head);scroll-margin-top:60px;}
+/* ---------- 正文 ---------- */
+p{margin:.62em 0;text-align:justify;text-indent:2em;}
+li p,li{text-indent:0;}
+ul,ol{margin:.55rem 0;padding-left:1.35rem}
+li{margin:.3rem 0;text-align:justify}
+blockquote{margin:1.15rem 0 1.5rem;padding:.85rem 1.35rem .95rem;border:1px solid var(--line);
+ border-left:5px solid var(--accent);background:var(--accent-soft);border-radius:4px 10px 10px 4px;color:#4d4636;}
+blockquote p{margin:.35rem 0;text-indent:0;font-size:.98rem;}
+blockquote .q-src{display:block;margin-top:.5rem;font-size:.86rem;color:var(--mut);text-align:right;}
+/* ---------- 标注弱化: 图号 / 页码 ---------- */
+.fig{color:var(--accent);font-weight:600;font-size:.92em;white-space:nowrap;}
+.pgm{color:var(--mut);font-size:.88em;white-space:nowrap;}
+strong{color:#3c3320;font-weight:600;}
+code{background:var(--line2);padding:.06rem .28rem;border-radius:3px;font-size:.9em;}
+hr.sep{border:none;border-top:1px dashed var(--line);margin:2rem 0}
+/* ---------- 表格 ---------- */
+table{border-collapse:collapse;margin:1.1rem 0;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.45rem .65rem;text-align:left;vertical-align:top}
+th{background:var(--accent-soft);color:var(--head)}
+/* ---------- 图版 ---------- */
+h2.plates-h{margin-top:3rem}
+.plates{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.15rem;margin:1rem 0 .5rem;}
+figure{margin:0;text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:.6rem .6rem .75rem;}
+figure img{max-width:100%;height:auto;border-radius:4px;display:block;margin:0 auto;}
+figcaption{color:var(--mut);font-size:.83rem;line-height:1.65;margin-top:.5rem;text-align:left;text-indent:0;}
+figcaption .pg-mark{display:block;color:var(--accent);font-size:.78rem;margin-bottom:.15rem;}
+@media(max-width:600px){.plates{grid-template-columns:1fr}.wrap{padding:1.4rem .9rem 3rem}}
+/* ---------- 页脚 ---------- */
+footer{margin-top:3.2rem;border-top:1px solid var(--line);padding-top:1rem;color:var(--mut);
+ font-size:.86rem;font-family:"Microsoft YaHei","PingFang SC",sans-serif;line-height:1.8;text-indent:0;}
+/* ---------- 目录页卡片 ---------- */
+.cards{list-style:none;padding:0;margin:1.2rem 0}
+.cards li{border:1px solid var(--line);border-radius:9px;margin:.6rem 0;background:var(--paper);overflow:hidden}
+.cards a{display:block;padding:.75rem 1.05rem;text-decoration:none;color:var(--ink);}
+.cards a:hover{background:var(--accent-soft)}
+.cards .pill{display:inline-block;background:var(--accent);color:#fff;border-radius:4px;padding:.08rem .5rem;
+ font-size:.78rem;margin-right:.5rem;font-family:"Microsoft YaHei","PingFang SC",sans-serif;}
+.cards .pg{color:var(--mut);font-size:.85rem;float:right;margin-top:.18rem;}
+.cards .desc{display:block;color:var(--mut);font-size:.82rem;margin-top:.12rem;text-indent:0;}
+</style></head>
+<body>
+<nav class="top"><a class="navlink" href="ch09.html">← 第 九 章</a>
+<span class="mid">文字与图片:印刷媒体上的照片 1920—1980</span>
+<a class="navlink" href="ch11.html">第 十一 章 →</a></nav>
+<div class="wrap">
+<h1><span class="ch-no">第 十 章</span>文字与图片:印刷媒体上的照片 1920—1980<span class="ch-range">第458–511页</span></h1>
+<nav class="toc"><div class="toc-head"><b>章 节 导 览</b><span class="hint">点击跳转至对应小节</span></div><ul><li><a href="#s1"><span class="tno">10.1</span><span class="ttl">章首与引言:世纪之交印刷媒体的趋势</span></a></li><li><a href="#s2"><span class="tno">10.2</span><span class="ttl">20世纪二三十年代的欧洲新闻摄影</span></a></li><li><a href="#s3"><span class="tno">10.3</span><span class="ttl">图片杂志的兴起:法国《观察》与英国的图片周刊</span></a></li><li><a href="#s4"><span class="tno">10.4</span><span class="ttl">新闻摄影——战争报道</span></a></li><li><a href="#s5"><span class="tno">10.5</span><span class="ttl">"二战"后的新闻摄影</span></a></li><li><a href="#s6"><span class="tno">10.6</span><span class="ttl">20世纪30年代的小型相机摄影</span></a></li><li><a href="#s7"><span class="tno">10.7</span><span class="ttl">印刷品中的图片:广告</span></a></li><li><a href="#s8"><span class="tno">10.8</span><span class="ttl">出版物上的照片:时尚和名人</span></a></li><li><a href="#s9"><span class="tno">10.9</span><span class="ttl">章末人物小传:亨利·卡蒂埃—布列松</span></a></li><li><a href="#s10"><span class="tno"></span><span class="ttl">本章小结</span></a></li><li><a href="#plates"><span class="tno">图版</span><span class="ttl">本章图版(节选自原书)</span></a></li></ul></nav><h2 id="s1"><span class="secno">10.1</span>章首与引言:世纪之交印刷媒体的趋势(书页458–461)</h2>
+<p>章首引用彼得·潘特(Peter Panter)1926年的一段话点明主旨:"任何宣传者都明白带有倾向性照片的价值:从广告到政治宣传海报,一张照片如果经过恰当的挑选,则能冲击、唤起或抓住人心,传递出全新的独特的真理。"20世纪20年代,欧洲现代主义者宣称"新时代的摄影师来了",此前章节所述的审美观与创作理念不仅影响艺术摄影,也波及新闻摄影。随着半色调印刷技术及印刷材料的进步,新闻摄影和广告摄影为摄影师开辟了全新领域,杂志成为报道摄影的主要载体,连第八章所论纪实摄影的理性也受其冲击,"彻底且革命性地改变了摄影师的角色、照片的功能,以及公众接受新闻和新理念的方式"。</p>
+<p>世纪之交,图片杂志的内容从家庭阅读转向有文化的城市读者,开始意识到"照片作为插图来源的重要性"。随着19世纪90年代半色调印刷的出现(《美国画报》《伦敦新闻画报》《现代巴黎》《柏林画报》等综合性画报纷纷采用),照片无需再经艺术家手工绘制即可直接刊印;杂志迅速重视版面设计,不同大小和形状的图片被精心编排,甚至采用重叠与跨页形式,专题报道和纯图片故事相继出现。罗尔和沃特为法国画报拍摄,詹姆斯·H.赫尔(J.C.赫曼特、亚瑟·休伊特)等为美国周刊拍摄,激发了人们对新闻摄影的兴趣,最终促成《生活》周刊、《观察》杂志(Look)、《图片邮报》《巴黎竞赛》画报等一批杂志的成功。报纸因印刷质量差、截稿期紧而少用照片,唯一的例外是阿诺德·金瑟(Arnold Genthe)拍摄的1906年旧金山地震火灾照片(<span class="fig">图586</span>),那是他出于个人动机、自借相机在火灾后记录下的"毁灭性美感"。周刊竞争促使记者携带小型相机奔赴世界各地的战场:在芬顿、布雷迪等人奠定的传统之上,路吉·巴兹尼报道了义和团起义与日俄战争,贺拉斯·W.尼科尔斯受英国媒体委托报道布尔战争,力求兼顾"最真实的场景"与"符合挑剔的有艺术品位的人的需求";吉米·赫尔(Jimmy Hare)1898年为《柯里尔周刊》拍摄美西战争(<span class="fig">图587</span>),一举提高该刊发行量与广告价值,奥古斯汀·维克托·卡萨索纳(Agustín Víctor Casasola)则最早以新闻摄影记者自居,大型相机拍出的墨西哥革命照片(<span class="fig">图588</span>)充满现代感,却因缺少画报载体而少有机会与公众见面。第一次世界大战期间,军队"对所有的普通摄影师都有严格的准入限制",赫尔也抱怨"如果没有官方书面许可,哪怕随意拍摄一张照片也会被逮捕",许多惨烈画面因此无缘见报。战后的转折来自器材进步:德国人发明小巧轻便的埃尔曼诺克斯新闻相机,尤其是1925年徕卡公司推出的35毫米胶片相机,以及1930年稍大的禄莱福来克斯双镜头相机。徕卡"唤起了拍摄者内心的直觉,而不是深思熟虑后的反应",使画面充满自发性和随意性;从30年代起,人们开始接受画面模糊感和放大后的颗粒感,一种与此前"预先可视化、画面清晰而印刷精美"截然不同的新理念开始形成。</p>
+<h2 id="s2"><span class="secno">10.2</span>20世纪二三十年代的欧洲新闻摄影(书页462–468)</h2>
+<p>德国魏玛共和国时期,德国摄影各领域成就辉煌,新闻摄影也顺理成章地蓬勃发展。《柏林画报》早在19世纪90年代即引入半色调印刷,此后《慕尼黑画报》等一批新画报周刊相继出现。都市读者渴望社会活动、电影、体育和境外生活的图片故事,要求摄影师拍摄成组照片以便剪裁编排,用图片讲故事,使读者几乎"忘记文字阅读"曾是获取信息的主要方式。这种图片故事早在40年前即已昙花一现:纳达尔1886年在《插图杂志》上刊出对化学家谢夫勒尔的采访(<span class="fig">图590–593</span>),由保罗·纳达尔拍摄的27张照片中8张见刊,画面中人物的僵硬后来借助更快的镜头与35毫米相机得以避免。随着成组图片故事流行,图片编辑角色日益重要,《慕尼黑画报》的斯蒂凡·洛伦特(Stefan Lorant)展示出在图片挑选、空间安排与排版方面的非凡能力。图片代理机构约从19世纪90年代出现,20年代起积极参与发掘故事、委托拍摄与代收费用的全过程,德国的Photodienst(更以Dephot闻名)和Weltrundschau成为1928年后德国周刊的主要图片来源;但个人摄影师依旧是"新闻摄影的脊梁",为"捕捉到恰如其分的瞬间"而等待数小时。德国人艾瑞克·萨洛蒙(Erich Salomon)原为律师,1928年42岁时以埃尔曼诺克斯相机在自然光下拍摄政治会议、法庭审判与外交场合,快门虽固定在1/25秒且使用三脚架,拍摄对象却往往意识不到快门按下的瞬间;这类"抓拍照片"充满新鲜感与心理冲击,1931年结集为《不设防的当代名人》(<span class="fig">图594</span>),如同"接近权力和富豪阶层拍照的间谍"。蒂姆·吉戴尔回顾这一代摄影师,列出波斯哈德、艾森斯塔特、柯特兹、慕卡西、菲利克斯·H.曼(原名汉斯·鲍曼)、威利·鲁格、恩宝等名字:匈牙利画家兼体育记者马丁·慕卡西1931年在非洲拍摄的《利比里亚青年》(<span class="fig">图595</span>)显示其报道敏感;美联社驻德记者阿尔弗雷德·艾森斯塔特尤重姿势与暗示性细节(<span class="fig">图596</span>);柯特兹擅长在日常题材中传递诗意;包豪斯出身的恩宝(Umbo)有柏林电影界经历,作品带着"街头快照"般的随意感(<span class="fig">图599</span>)。</p>
+<p>1925至1932年在德国出版、后迁往捷克的《工人画报》(Arbeiter-Illustrierte-Zeitung)大量使用照片,封面采用约翰·哈尔特菲尔德(John Heartfield)制作的蒙太奇作品,带有达达主义敏感性与左翼政党意识形态(<span class="fig">图597</span>),他通过重新组合现成的剪报素材为工人解读社会政治事件。苏联方面,构成主义与意识形态相呼应:亚历山大·罗钦科以蒙太奇、特写和特殊角度为马雅可夫斯基诗作及《左翼艺术家》《新左翼》(<span class="fig">图598</span>)制作插图,苏联艺术家认为蒙太奇是"达成再教育、告知并说服人们这项艰巨任务的最直接和最成功的途径和方式";利西茨基亦设计了大量蒙太奇封面海报。如实摄影同样重要,鲍里斯·伊格纳托维奇的工地照片(<span class="fig">图542</span>)以强烈色调对比与对角线构图传递社会意义;30年代中期又出现忽略形式主义、关注人性化的趋势,代表有阿卡迪·谢克赫特、马克思·阿尔伯特(《建设中的苏联》杂志,<span class="fig">图600</span>费尔干纳运河)与吉奥尔格·泽尔玛。德米特里·巴尔特曼茨与叶甫根尼·卡尔戴是苏联最著名的战地摄影师,后者在卫国战争四年间拍摄了1500多幅作品(<span class="fig">图601</span>),包括著名的纽伦堡审判照片。东欧的蒙太奇同样活跃:斯楚卡的《科马尔·巴夏》(<span class="fig">图603</span>)被称作"视觉诗歌",波德萨德奇的《城市,生活的工厂》(<span class="fig">图604</span>)与捷克斯洛伐克的卡雷尔·泰格都是构成主义书刊封面的典型代表。</p>
+<h2 id="s3"><span class="secno">10.3</span>图片杂志的兴起:法国《观察》与英国的图片周刊(书页468–471)</h2>
+<p>小型相机问世后不久,1928年法国人吕西安·沃格尔(Lucien Vogel)在巴黎创办《观察》杂志(Vu),他认为杂志"既是一种表达途径,也是一种行动途径",比《柏林画报》更关注政治;法国自19世纪90年代《图画报》《现代巴黎》起即有使用新闻照片的悠久传统。有些作品既非插图也非严格意义上的新闻摄影,如柯特兹的《布卢瓦的十字路口》(<span class="fig">图508</span>),其画面内容与高雅形式使其离开文字也能被欣赏;艺术总监亚历山大·利伯曼以富创意的蒙太奇封面和专题使杂志独具一格。20世纪30年代德国政局无意中推动了新闻摄影与35毫米相机的新发展:画报成为纳粹宣传工具后,许多杂志摄影师和编辑携带器材、经验与远见逃往法国、英国乃至美国,洛伦特即为代表,他使伦敦的《每周画报》《图片邮报》在30年代更为活跃。慕卡西1933年后担任《哈珀斯芭莎》时尚摄影师,艾森斯塔特则成为《生活》周刊座上宾,此后40年为该刊拍摄了1000多组图片故事;萨洛蒙则被纳粹追捕,1944年死于奥斯威辛集中营。英国新闻摄影融合苏联构成主义、新客观主义与本国风光民俗传统,《听众》《每周画报》竞相采用画面震撼的照片;1938年《图片邮报》创刊,在洛伦特与逃亡摄影师库特·哈顿、曼的努力下吸取德国经验而成为受英国读者欢迎的全新周刊,斯宾塞、布兰特倾向社会题材,伯特·哈迪从《图片邮报》起步,终成"全能摄影师",确立了"英国平民主义理念"。</p>
+<h2 id="s4"><span class="secno">10.4</span>新闻摄影——战争报道(书页472–476)</h2>
+<p>1936年,亨利·卢斯创办的《生活》周刊虽然灵感源于欧洲,却是一本典型美国杂志,几乎成了新闻摄影的标杆旗帜;它除吸纳欧洲画报经验外,还顾及卢斯集团参与的新闻片《时代进行曲》,《时代》《财富》也大量图文结合报道美国工业化。首发刊以玛格丽特·伯克—怀特拍摄的《蒙大拿州的佩克堡大坝》(<span class="fig">图602</span>)为封面,图片编辑威尔逊·希克斯称它使"图片自身可以达到文字一样的效果";大开本涂层纸精美印制,让杂志创刊头三年就吸引300多万读者,此后美国、欧洲出现《观察》(Look)、《假日》、《图片邮报》、《今日》、《巴黎竞赛画报》、《明镜周刊》等一批同类杂志。1936至1945年间,埃塞俄比亚、中国、法国、意大利、苏联及太平洋岛屿的战乱影像充斥版面,观众由此前所未有地贴近战争。艾森斯塔特1935年拍摄埃塞俄比亚士兵的光脚特写(<span class="fig">图596</span>),揭示其面对装备精良之敌的悲惨处境;西摩(Chim,大卫·西摩)《巴塞罗那的五月》(<span class="fig">图605</span>)以强烈对比与仰头妇女的表情传递紧张情绪;最有名的当属匈牙利裔摄影师罗伯特·卡帕的《共和军战士之死》(<span class="fig">图606</span>),其西班牙内战照片刊于《观察》《图片邮报》并于1938年结集为《死亡正在发生》,他一再自称喜欢"当一名自由的、不受任何人雇佣的战地摄影师",名言是"如果你的照片拍得不够好,那是因为你靠得不够近";1944年他为《生活》拍摄诺曼底登陆(<span class="fig">图607</span>),1954年误入雷区死于印度支那。伯克—怀特、李·米勒、卡尔·迈登斯、乔治·罗杰、乔治·西尔克、W.尤金·史密斯(<span class="fig">图608</span>)等活跃于前线,史密斯对士兵与平民的同情深刻影响西方战地报道;此后朝鲜战争的邓肯(<span class="fig">图609</span>雪地土耳其骑兵如奥托曼细密画)、越南的菲利普·琼斯·格雷菲斯、缅甸与巴基斯坦的卡格诺尼(<span class="fig">图610</span>)及麦库林(<span class="fig">图611</span>)延续这一传统。东线方面,桑科(<span class="fig">图612</span>)、巴尔特曼茨(<span class="fig">图613</span>)描绘受害者伤痛,卡尔戴记录攻克柏林的胜利(<span class="fig">图601</span>);瑟贝尔格兄弟记录巴黎解放(<span class="fig">图614</span>);日本随军摄影师山端庸介(Yōsuke Yamahata)拍摄的原子弹爆炸后长崎景象,事发40多年后才被曝光,对任何国籍的观众都是触目惊心的核灾难实录。</p>
+<h2 id="s5"><span class="secno">10.5</span>"二战"后的新闻摄影(书页476–481)</h2>
+<p>战后画报内容仍以战争与毁灭为主。安德烈亚斯·费宁格的自拍像《摄影记者》(<span class="fig">图616</span>)以镜头挡住眼睛,使人物看不出性别、年龄与国籍,被媒体广泛采用。科学类照片——维胥尼亚与戈罗的显微影像、空中摄影——提高了读者的科学认识;伯克—怀特拍摄的苏联照片也让美国读者首见这个陌生国度。比肖夫、雷尼·布里(<span class="fig">图615</span>《北京天安门广场》)、恩斯特·哈斯、卡蒂埃—布列松与马克·吕布等把镜头对准远东,比肖夫还深入南美与印度。随着照片需求激增,图片代理机构地位空前,其中最有名的是1947年由罗伯特·卡帕、卡蒂埃—布列松、西摩和乔治·罗杰共同创办的马格南图片社。战后编辑与摄影师都注重采集点滴"色彩",体现西方世界对"天下一家"的向往:曼诺思镜头下希腊村民拉船(<span class="fig">图617</span>)与比肖夫的《印度贾姆谢德布尔的钢铁厂》(<span class="fig">图618</span>)新旧对比俱为典型;他们也一致认同"摄影可以提供的最重要的服务"是记录并解释人与人、人与自身的关系。1955年,爱德华·斯泰肯出任纽约现代艺术博物馆摄影部主任后不久即策划"人类一家"摄影展,收录68个国家的508幅作品,以"三维图片杂志"的形式嵌置于他与韦恩·米勒、建筑师保罗·鲁道夫设计的版式之中,颂扬"天下一家人"的理念,摄影师对被选中作品的大小、质量与陈列环境均无发言权。书中也提醒人们注意编辑政策与摄影师主张的关系:史密斯与《生活》周刊合作中认为编辑的剪裁与说明可能中立甚至歪曲其本意,其1950年拍摄的图片故事《西班牙村庄》(<span class="fig">图654–658</span>)迟至1951年4月方刊登,至1954年史密斯辞职才算完结。到60年代中期,新闻杂志淡出或减少图片故事,平面媒体的新闻摄影逐渐被电视取代;1967年,罗伯特·卡帕之弟、自由摄影师康奈尔·卡帕发起"关怀摄影基金"(即后来的纽约国际摄影中心),致敬比肖夫、卡帕、柯特兹、西摩、丹·维纳等"关怀摄影师",把新闻图片同里斯、海因和FSA开创的社会纪实传统联系起来。</p>
+<h2 id="s6"><span class="secno">10.6</span>20世纪30年代的小型相机摄影(书页481–486)</h2>
+<p>小型相机最初为报道与捕捉人物心理而生,很快也成为欧洲摄影师个人表达的工具。柯特兹自视作品为艺术摄影,其对关键瞬间的敏感与组织画面视觉元素的能力(见第九章)启发了卡蒂埃—布列松与布拉塞。布列松的创作理念可概括为"决定性瞬间":要求眼睛、身体与头脑高度协调,在形式与心理微妙瞬间出现的刹那本能判断并捕捉;他的《巴黎欧洲广场》(<span class="fig">图619</span>)里行人跳起躲避积水、积水倒映街景的画面,阐释了"摄影即是在不足一秒的瞬间内,同步识别一个事件的意义所在以及表达这一事件所需形态的精确组合"。布拉塞原为绘画学生,1923年迁居巴黎后在柯特兹建议下用6.5×9cm福伦达相机拍摄酒吧、妓院与街头的夜生活,<span class="fig">图622</span>、623体现其对光线与氛围的敏锐处理,1933年出版《夜之巴黎》;与之对照的是维吉(Weegee)的《一丝不挂的城市》,作品带有不寻常的情绪与智慧,其《评论家(歌剧开场之夜)》(<span class="fig">图624</span>)超越了日常报道的肤浅。在法国,这一理念的传承者有杜瓦诺(40年代后期放弃商业与时尚摄影转向街头,捕捉工业时代个体的独特性,<span class="fig">图625</span>)、维利·罗尼与伊齐(<span class="fig">图626</span>,抒情而浪漫)以及多次受《巴黎竞赛》与《现实》杂志委托的布巴特(<span class="fig">图627</span>)。与此同时,人们把对摄影作品的欣赏与制作区分开来,接受颗粒、有限色调与粗糙对比作为摄影介质固有的特点,曾仅用于杂志出版的照片由此获得全新的艺术价值,开始以画册形式出版、被展出与收藏。摄影画册随之繁荣:艾伯特·伦格—帕奇的《美丽的世界》1928年出版,布列松的《决定性瞬间》1952年出版,后者空前成功,让出版商意识到照片的市场潜力;60年代起《光圈》杂志、大卫·戈德兰以及欧洲的特里亚德、罗伯特·戴乐比尔、克雷亚蒂斯和德国席尔默·莫泽尔出版集团纷纷出版摄影图书刊物。</p>
+<h2 id="s7"><span class="secno">10.7</span>印刷品中的图片:广告(书页487–492)</h2>
+<p>20世纪20年代之前,照片在广告中的重要性未被广泛认知,半色调印刷的高成本限制了其使用。1923年英国《商业艺术和工业》杂志称照片变得"如此物美价廉",美国《印刷机油墨》也赞赏"印刷纸张、印刷制版技术和油墨质量都取得了令人可喜的进步";1929年德国《应用图像》乐观预言照片"将为具有天赋的艺术家们提供一个尤为广阔的创作领域",广告自此成为"实现想法和创意的新媒介"。一战后公众审美转向客观影像,包豪斯与构成主义者把摄影当作消除纯艺术与应用艺术界限的工具。30年代,拜耶、塞西尔·比顿、劳瑞·阿尔宾—吉略特、曼·雷、莫霍利—纳吉、保罗·奥特布里吉、查尔斯·希勒、斯泰肯与莫里斯·塔巴德等静物摄影家纷纷投身商业广告,芬谢尔、伯克—怀特、安东·布吕尔、维克多·开普勒与尼古拉斯·穆雷等甚至几乎专拍广告;远东的日本摄影师亦充满现代主义气息,小石清的《微笑的眼药水》(<span class="fig">图628</span>)获1930年日本首届广告摄影展三等奖。斯泰肯将商业界的支持比作文艺复兴美第奇家族对艺术家的赞助,奥特布里吉则针锋相对地指出广告摄影师多与"纯粹的物质世界"打交道。美国的克拉伦斯·怀特摄影学校培育了大量人才,布吕尔、伯克—怀特、奥特布里吉、拉尔夫·斯坦纳、玛格丽特·沃特金斯等将学校的设计理念融入商业创作,沃特金斯1925年为沃尔特·汤普森广告公司拍摄的《凤凰牌芝士》(<span class="fig">图629</span>)即为一例。受新客观主义影响,广告摄影强调"事物本身",特写让"天鹅绒看起来比它本身更加柔软和绵厚,让钢铁看起来比它本身更加坚硬",布吕尔为男装厂拍摄的《穿针引线的双手》(<span class="fig">图630</span>)即以细节传递手工品质;法国摄影师卢西恩·洛雷勒则主张广告需要"震惊"以"激起人们贪婪的欲望"。相比之下美国广告忌讳过度扭曲,布吕尔、穆雷(<span class="fig">图631</span>)、奥特布里吉、斯泰肯(<span class="fig">图579</span>)、斯坦纳(<span class="fig">图580</span>)的产品照都是逼真静物,蒙太奇与拼贴仅用于时尚名人摄影;列哈伦·阿·希勒为医疗器械公司拍摄的《古往今来的手术系列》(<span class="fig">图632</span>)依赖舞台与戏剧造型,堪称"当代电视广告的先驱"。一战后一些记者尝试介于广告与新闻之间的拍摄,《财富》杂志在30年代即刊登精美插图宣传美国工业,伯克—怀特坦言感受到"工业化的恢宏气势",此后公司年报中的光鲜照片也引发对新闻摄影角色的质疑。色彩是当代广告吸引力的重要来源:1925年《彭罗斯年鉴》已记录公众对彩色封面的期待,30年代普遍采用三色印刷(碳溴工艺),工序多达80余道,《时尚》杂志1932年率先刊登布吕尔与费南德·布尔日的彩色广告;威尔·康奈尔、希勒、开普勒、穆雷、奥特布里吉、瓦伦丁·莎拉、H.I.威廉姆斯等为《美丽家居》等杂志拍摄大量食品、时装与工业彩色照片。如今相机不但是宣传工具,还能制造以假乱真的"现实",当代广告摄影水准极高(<span class="fig">图633</span>、634),而广告摄影与表达摄影的界限始终模糊,布鲁多维奇早已预见其创作空间。</p>
+<h2 id="s8"><span class="secno">10.8</span>出版物上的照片:时尚和名人(书页493–505)</h2>
+<p>时尚与名人照片既非严格纪实也非严格广告,需要营造幻觉,技巧是核心。现代时尚摄影起源于巴黎:罗伊特林根工作室(<span class="fig">图635</span>)、比索奈·艾·塔波尼、瑟贝尔格兄弟早在19世纪初即为法国杂志拍摄时装照;《时尚》杂志20世纪20年代从社会新闻画报转型为时尚杂志,率先刊登阿道夫·德·梅耶(巴朗)柔和精致的作品(<span class="fig">图636</span>),1923年斯泰肯取代梅耶成为康迪纳仕集团首席摄影师,通过组织模特与背景拍出"新时尚摄影"的催化剂式作品,其华裔女演员黄柳霜特写(<span class="fig">图637</span>)兼具现代主义与内向神秘的气质;受其影响的乔治·霍伊宁根—休内活跃于巴黎时尚圈,沐浴系列(<span class="fig">图638</span>)致敬古典雕塑与新客观主义。1929年起比顿以巴洛克幻想与舞台感拍摄明星(<span class="fig">图639</span>《玛琳·黛德丽》),英国《时尚》《哈珀斯芭莎》造就了桃乐西·韦尔丁、芭芭拉·克—什梅耶等名人肖像摄影家。经济大萧条期间,新客观主义的冷峻优雅在美国遭遇自然主义与纪实传统的挑战,慕卡西的抓拍式海滩泳装模特(<span class="fig">图640</span>)开创户外运动健康美的方向,弗里塞尔以自然光线与新闻摄影自发性拍摄皮毛时装(<span class="fig">图641</span>)。30年代超现实主义渗入时尚摄影:霍斯特发明了以蒙太奇和镜子混淆现实的手法,麦克贝恩为艾尔莎·兰彻斯特搭建达利式背景(<span class="fig">图642</span>),画家贝拉尔、契里科、唐吉的影响及曼·雷以自己画作《天文台时间:情人们》作背景的《哈珀斯芭莎》作品(<span class="fig">图644</span>)无不如此;40年代战争的迫近带来时空错乱的恐怖感,罗林斯1944年《时尚》封面以镜子营造不确定时空(<span class="fig">图643</span>),布鲁门菲尔德从集中营获释后在美国创作的多重镜像作品(<span class="fig">图645</span>)传达痛苦与破碎的记忆。战后时尚摄影融合新客观、超现实与纪实模式:阿维顿秉持"永远不采取两次同样的想法来对待同一个景物"(<span class="fig">图651</span>),佩恩在摩洛哥的宫殿中为模特丽莎·佛萨格弗斯拍摄(<span class="fig">图649</span>)、参考油画配色,达尔—沃尔夫色彩华丽(<span class="fig">图646</span>),莱斯利·吉尔专拍画面简洁的静物(<span class="fig">图650</span>),巴斯曼、斯特恩等亦各具风格;黛安·阿勃丝、威廉·克莱恩与鲍勃·理查森的时装作品则充满自主的纪实风格。欧洲时尚摄影在战时与战后一度被美国甩远,直到60年代大卫·贝利令其重拾自信;70年代巴黎《时尚》刊登盖·伯丁与赫尔穆特·纽顿的作品,反映对女性看法的转变,并激发莎拉·穆恩(<span class="fig">图648</span>)、蒂波娃·特碧维莉(<span class="fig">图652</span>)以氛围淡化女性的弱者角色。至80年代男性时装受到重视,主流的时尚摄影师获得更多自由,时尚作品也被当作艺术品研究与收藏;罗兰·巴特在《明室》中谈到"将一切都转化成图像"带来的不安,而照片在印刷品中的广泛使用,最终让公众更愿意读图,并催生了画册消费群、展览观众与收藏家。</p>
+<h2 id="s9"><span class="secno">10.9</span>章末人物小传:亨利·卡蒂埃—布列松(书页510–511)</h2>
+<p>亨利·卡蒂埃—布列松(Henri Cartier-Bresson)1933年首次在纽约朱利安·莱维画廊展出时,作品被评价为"模棱两可、摇摆不定和意外的"。他早年师从安德烈·洛特学画数年,1930年开始使用徕卡相机并很快显露出摄影天赋,公开承认受柯特兹、慕卡西与恩宝等新闻摄影师的影响;1932年起为《哈珀斯芭莎》和《观察》拍照,走上新闻摄影之路,其著名的"决定性瞬间"理念主张摄影是"在不足一秒的瞬间内,同步识别一个事件的意义所在以及表达这一事件所需形态的精确组合"。他一度学习电影,与斯特兰德、雷诺阿合作,1937年制作讲述西班牙医疗援助的《复活》,战争中被德国关押三年后逃脱并拍摄《回归》;1946年纽约现代艺术博物馆为其举办回顾展,1947年与卡帕、西摩、乔治·罗杰共创马格南图片社,此后长期游历欧洲、亚洲与美国,出版了《转型中的中国》(1954)、《莫斯科人民》(1955)与《亚洲的面孔》(1972)等摄影集。他强调关注能唤起全人类梦想与直觉的题材,其理念深刻影响了几代年轻摄影师,生命最后几年他搁置相机、重拾画笔。</p>
+<h2 class="fin">本章小结</h2>
+<p>本章循"文字与图片"的主线,勾勒出1920至1980年间印刷媒体如何把摄影从小众的艺术实践转变为大众传播的核心手段。半色调印刷与小型相机(徕卡、禄莱福来克斯)是两条技术支柱,它们支撑起德国、法国、英国与美国的画报周刊时代以及《生活》《观察》《图片邮报》《巴黎竞赛》等杂志的黄金岁月;战争报道、广告与时尚摄影在版面上相互渗透,催生了萨洛蒙的抓拍、卡帕的战地信条、布列松的"决定性瞬间"与斯泰肯的"人类一家"等标志性成果;图片代理机构与马格南等合作制图片社确立了现代图片产业模式;当新闻照片以画册和展览形式获得艺术价值后,电视的兴起终结了画报的垄断地位,而关怀摄影基金(国际摄影中心)将人文主义新闻摄影的传统延续下去。</p>
+<hr class="sep"><h2 class="plates-h" id="plates">本章图版(节选自原书)</h2><p class="subtitle-line">该章范围内以图示为主的页面(图注页)选录,供对照正文浏览。</p><div class="plates"><figure><img src="images/ch10_p483.jpg" alt="书页 483 图版" loading="lazy"><figcaption><span class="pg-mark">▲ 书页 483</span>书页 483 图版</figcaption></figure>
+<figure><img src="images/ch10_p469.jpg" alt="书页 469 图版" loading="lazy"><figcaption><span class="pg-mark">▲ 书页 469</span>书页 469 图版</figcaption></figure>
+<figure><img src="images/ch10_p508.jpg" alt="书页 508 图版" loading="lazy"><figcaption><span class="pg-mark">▲ 书页 508</span>书页 508 图版</figcaption></figure>
+<figure><img src="images/ch10_p509.jpg" alt="书页 509 图版" loading="lazy"><figcaption><span class="pg-mark">▲ 书页 509</span>书页 509 图版</figcaption></figure>
+<figure><img src="images/ch10_p501.jpg" alt="书页 501 图版" loading="lazy"><figcaption><span class="pg-mark">▲ 书页 501</span>路易斯·达尔·沃尔夫。《双面人》（77℃c。℃“切砝），194</figcaption></figure>
+<figure><img src="images/ch10_p500.jpg" alt="书页 500 图版" loading="lazy"><figcaption><span class="pg-mark">▲ 书页 500</span>欧文·布鲁门菲尔德。《看起来新鲜的》(WhatLooksNew)，1947</figcaption></figure></div>
+<footer>
+<p>《世界摄影史》(第四版中文版)各章详细阐述 · 页码均为中文版书页页码(书页 = PDF 页 − 2) · 图版节选自原书扫描</p>
+<p><a href='ch09.html' style='color:var(--accent)'>← 上一章</a> · <a href="index.html" style="color:var(--accent)">返回目录</a> · <a href='ch11.html' style='color:var(--accent)'>下一章 →</a></p>
+</footer>
+</div></body></html>

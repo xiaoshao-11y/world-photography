@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全书前后辅文概述 · 世界摄影史(第四版)各章详细阐述</title>
+<style>
+:root{--ink:#26241f;--mut:#8a867c;--line:#e6e1d5;--line2:#efece3;--bg:#fbfaf7;--paper:#ffffff;
+     --accent:#8a6d3b;--accent-soft:#f3eee2;--head:#4b3d23;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font-family:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",Georgia,serif;
+ line-height:1.95;font-size:16.5px;letter-spacing:.012em;}
+.wrap{max-width:820px;margin:0 auto;padding:2.4rem 1.5rem 4.5rem;}
+/* ---------- 顶部导航 ---------- */
+nav.top{position:sticky;top:0;background:rgba(251,250,247,.97);backdrop-filter:blur(4px);
+ border-bottom:1px solid var(--line);padding:.5rem 1rem;display:flex;gap:.5rem;
+ justify-content:space-between;align-items:center;font-size:.9rem;
+ font-family:"Microsoft YaHei","PingFang SC",sans-serif;z-index:9;}
+nav.top .navlink{color:var(--accent);text-decoration:none;padding:.12rem .55rem;border-radius:5px;white-space:nowrap}
+nav.top .navlink:hover{background:var(--accent-soft)}
+nav.top .mid{color:var(--mut);font-size:.85rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* ---------- 章标题 ---------- */
+h1{font-size:1.62rem;margin:2.8rem 0 .6rem;line-height:1.5;color:var(--head);}
+h1 .ch-no{display:inline-block;background:var(--accent);color:#fff;font-size:.82rem;font-weight:normal;
+ border-radius:4px;padding:.1rem .55rem;margin-right:.55rem;vertical-align:.16em;
+ font-family:"Microsoft YaHei","PingFang SC",sans-serif;letter-spacing:.05em;}
+h1 .ch-range{display:block;font-size:.88rem;color:var(--mut);font-weight:normal;margin-top:.35rem;}
+.subtitle-line{margin:0 0 1.6rem;font-size:.93rem;color:var(--mut);}
+/* ---------- 章内小节目录 ---------- */
+.toc{border:1px solid var(--line);border-radius:10px;background:linear-gradient(180deg,#fffdf8,#faf7f0);
+ padding:.9rem 1.2rem 1rem;margin:1.2rem 0 2rem;box-shadow:0 1px 5px rgba(90,70,30,.05);}
+.toc .toc-head{display:flex;align-items:center;gap:.55rem;margin-bottom:.65rem;padding-bottom:.55rem;
+ border-bottom:1px solid var(--line);font-family:"Microsoft YaHei","PingFang SC",sans-serif;}
+.toc .toc-head::before{content:"▤";color:var(--accent);font-size:1rem;}
+.toc .toc-head b{font-size:.92rem;color:var(--accent);letter-spacing:.22em;font-weight:600;}
+.toc .toc-head .hint{margin-left:auto;color:#b3ac9c;font-size:.76rem;letter-spacing:.08em;}
+.toc ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));
+ column-gap:1.4rem;row-gap:.1rem;}
+.toc li{margin:0;line-height:1.6;}
+.toc li a{display:flex;align-items:baseline;gap:.55rem;color:#55503f;text-decoration:none;
+ border-radius:5px;padding:.18rem .45rem .18rem .3rem;line-height:1.45;}
+.toc li a:hover{background:var(--accent-soft);color:var(--accent);}
+.toc .tno{color:var(--accent);font-weight:600;font-size:.84rem;min-width:2.6em;letter-spacing:.02em;}
+.toc .ttl{font-size:.9rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+/* ---------- 章尾小结 ---------- */
+h2.fin{display:flex;align-items:center;gap:.7rem;margin:3rem 0 1rem;border:none;background:none;padding:0;
+ font-size:1.05rem;color:var(--accent);}
+h2.fin::before{content:"◆";font-size:.95rem;}
+h2.fin::after{content:"";flex:1;border-top:1px solid var(--line);}
+h2.fin .secno{display:none;}
+/* ---------- 小节标题 ---------- */
+h2{font-size:1.14rem;margin:2.5rem 0 .8rem;padding:.32rem 0 .32rem .7rem;color:var(--head);
+ border-left:4px solid var(--accent);background:linear-gradient(90deg,var(--accent-soft),transparent 72%);
+ border-radius:0 6px 6px 0;line-height:1.45;scroll-margin-top:60px;}
+h2 .secno{color:var(--accent);font-weight:700;margin-right:.4rem;}
+h3{font-size:1.02rem;margin:1.8rem 0 .6rem;color:var(--head);scroll-margin-top:60px;}
+/* ---------- 正文 ---------- */
+p{margin:.62em 0;text-align:justify;text-indent:2em;}
+li p,li{text-indent:0;}
+ul,ol{margin:.55rem 0;padding-left:1.35rem}
+li{margin:.3rem 0;text-align:justify}
+blockquote{margin:1.15rem 0 1.5rem;padding:.85rem 1.35rem .95rem;border:1px solid var(--line);
+ border-left:5px solid var(--accent);background:var(--accent-soft);border-radius:4px 10px 10px 4px;color:#4d4636;}
+blockquote p{margin:.35rem 0;text-indent:0;font-size:.98rem;}
+blockquote .q-src{display:block;margin-top:.5rem;font-size:.86rem;color:var(--mut);text-align:right;}
+/* ---------- 标注弱化: 图号 / 页码 ---------- */
+.fig{color:var(--accent);font-weight:600;font-size:.92em;white-space:nowrap;}
+.pgm{color:var(--mut);font-size:.88em;white-space:nowrap;}
+strong{color:#3c3320;font-weight:600;}
+code{background:var(--line2);padding:.06rem .28rem;border-radius:3px;font-size:.9em;}
+hr.sep{border:none;border-top:1px dashed var(--line);margin:2rem 0}
+/* ---------- 表格 ---------- */
+table{border-collapse:collapse;margin:1.1rem 0;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.45rem .65rem;text-align:left;vertical-align:top}
+th{background:var(--accent-soft);color:var(--head)}
+/* ---------- 图版 ---------- */
+h2.plates-h{margin-top:3rem}
+.plates{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.15rem;margin:1rem 0 .5rem;}
+figure{margin:0;text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:.6rem .6rem .75rem;}
+figure img{max-width:100%;height:auto;border-radius:4px;display:block;margin:0 auto;}
+figcaption{color:var(--mut);font-size:.83rem;line-height:1.65;margin-top:.5rem;text-align:left;text-indent:0;}
+figcaption .pg-mark{display:block;color:var(--accent);font-size:.78rem;margin-bottom:.15rem;}
+@media(max-width:600px){.plates{grid-template-columns:1fr}.wrap{padding:1.4rem .9rem 3rem}}
+/* ---------- 页脚 ---------- */
+footer{margin-top:3.2rem;border-top:1px solid var(--line);padding-top:1rem;color:var(--mut);
+ font-size:.86rem;font-family:"Microsoft YaHei","PingFang SC",sans-serif;line-height:1.8;text-indent:0;}
+/* ---------- 目录页卡片 ---------- */
+.cards{list-style:none;padding:0;margin:1.2rem 0}
+.cards li{border:1px solid var(--line);border-radius:9px;margin:.6rem 0;background:var(--paper);overflow:hidden}
+.cards a{display:block;padding:.75rem 1.05rem;text-decoration:none;color:var(--ink);}
+.cards a:hover{background:var(--accent-soft)}
+.cards .pill{display:inline-block;background:var(--accent);color:#fff;border-radius:4px;padding:.08rem .5rem;
+ font-size:.78rem;margin-right:.5rem;font-family:"Microsoft YaHei","PingFang SC",sans-serif;}
+.cards .pg{color:var(--mut);font-size:.85rem;float:right;margin-top:.18rem;}
+.cards .desc{display:block;color:var(--mut);font-size:.82rem;margin-top:.12rem;text-indent:0;}
+</style></head>
+<body>
+<nav class="top"><a class="navlink" href="ch12.html">← 第十二章</a>
+<span class="mid">全书前后辅文概述</span>
+<span style="width:2.2rem"></span></nav>
+<div class="wrap">
+<h1>全书前后辅文概述</h1>
+<h1>致中国读者(第 8 页)</h1><p>作者内奥米·罗森布拉姆撰于中文版出版之际:1980 年她与丈夫(纪实摄影家沃尔特·罗森布拉姆)应中国政府邀请访华,为刘易斯·海因(Lewis W. Hine)作品展考察北京、上海、济南、广州等地;本书自 1980 年起撰写、以"囊括世界各地的摄影作品"为宗旨,故命名为《世界摄影史》,已被译为法语、波兰语、日语与中文。她指出照片能揭露社会弊病、记录重大事件、宣传产品与彰显个性,而"最有力度的照片往往融合了信息与情感"。</p><h1>序(第 9–10 页)</h1><p>阐述摄影史写作的方法论转变:摄影自诞生起即空前流行,成为"记录、教育、宣传并带来快乐的最廉价、最具说服力的手段";照片改变人们对自我、社会制度与自然关系的认知。摄影史写作从早期以技术为纲(埃德的《摄影史》),到承认美学与社会维度(纽霍尔的《摄影史:1839 到现在》、葛先姆夫妇的《摄影史:从镜箱到现代的开端》),再到社会文化史(塔夫脱《摄影与美国风情》、弗洛伊德《摄影与社会》)、本雅明《摄影小史》及《机械复制时代的艺术作品》、弗里佐《摄影简史》、科克与沙夫对摄影与绘画关系的研究,以及专业期刊《摄影史》(History of Photography)。作者说明本书体例:按主题与年代组织章节(肖像、纪实、广告与新闻摄影、个人艺术表达),同一人物可能在多章出现(如斯泰肯);章末人物小传突出代表性人物;<strong>三篇技术简史</strong>抽离技术细节置于相应时期末尾(第四版增补了数字技术内容);照片集强调公认的重要主题(肖像、风光、社会与科学纪实、新闻摄影)。第四版修订了最后两章并扩充参考书目。</p><h1>关于插图(第 11–13 页,序的延续)</h1><p>讨论照片原作与印刷复制品的区别;"彩版复制的原始照片或透明正片,其彩色染料已经相当准确地转为了印刷色彩"等说明,交代图版选用与复制的原则。</p><h1>后记(第 632–633 页)</h1><p>自上次修订以来创意摄影大发展:20 世纪各时期风格(画意主义、精确主义/新现实主义、30 年代人文主义影像)多可归入现代主义,且主要是西方工业国家的特征;"二战"后摄影风格多元化,互联网加速了理念与技法的全球传播;摄影实践分化为新闻纪实(人文主义方式)与以"自我表达"为旨趣的两大阵营;20 世纪 90 年代起影像不再仅被视为对现实的描绘,而应"如同对待书面文字一样,对影像的深层含义进行剖析";装置艺术、图像序列、蒙太奇等美学手段兴起,照片尺寸可达壁画大小,被纳入后现代主义旗帜之下;照片市场(拍卖行、画廊、博物馆)在英国、法国、德国、瑞士等地于 21 世纪初成熟,网站成为新场所;非洲等前殖民地国家出现一批通过肖像表现个性与尊严的后殖民主义摄影师(塞义杜·凯塔、迈萨·盖伊、阿扎吉洛、纳比尔·布特罗斯等),非洲摄影走向多元。</p><h1>编后记(第 718–721 页)</h1><p>中国摄影出版社的引进与翻译经过:原书 1984 年首版、被译为 4 种语言;2004 年引进第 3 版,因英文第 4 版修订而组织团队重新翻译。编译体例:首次出现的原文(人名、图片名、术语)随文标注、再次出现不加;参考书目保留原语种。出版过程受到多方关注:2011 年赵迎新社长在美国书展向作者介绍中文版进度;张水澄受邱茉莉委托为原书提供中国摄影资料;林少忠与罗森布拉姆多年书信往来,参与"Straight Photography"等术语译法确定;摄影家、评论家、策展人鲍昆对版权引进与出版投入大量精力,审校第 4 版第一、二、九、十章及技术简史部分,多方求证术语译法(如洛塔·雅各比"Photogenic"摄影方法的首次翻译)。</p>
+<hr class="sep">
+<footer>
+<p>《世界摄影史》(第四版中文版)各章详细阐述 · 页码均为中文版书页页码(书页 = PDF 页 − 2) · 图版节选自原书扫描</p>
+<p><a href='ch12.html' style='color:var(--accent)'>← 上一章</a> · <a href="index.html" style="color:var(--accent)">返回目录</a></p>
+</footer>
+</div></body></html>
