@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="《世界摄影史》(第四版,内奥米·罗森布拉姆著)各章详细阐述网页版。">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<meta property="og:title" content="总览:全书结构及各章节内容归纳"><meta property="og:description" content="《世界摄影史》(第四版,内奥米·罗森布拉姆著)各章详细阐述网页版。"><meta property="og:type" content="website"><meta property="og:image" content="https://xiaoshao-11y.github.io/world-photography/images/cover.jpg">
 <title>总览:全书结构及各章节内容归纳 · 世界摄影史(第四版)各章详细阐述</title>
 <style>
 :root{--ink:#26241f;--mut:#8a867c;--line:#e6e1d5;--line2:#efece3;--bg:#fbfaf7;--paper:#ffffff;
@@ -99,6 +102,21 @@ footer{margin-top:3.2rem;border-top:1px solid var(--line);padding-top:1rem;color
  font-size:.78rem;margin-right:.5rem;font-family:"Microsoft YaHei","PingFang SC",sans-serif;}
 .cards .pg{color:var(--mut);font-size:.85rem;float:right;margin-top:.18rem;}
 .cards .desc{display:block;color:var(--mut);font-size:.82rem;margin-top:.12rem;text-indent:0;}
+/* ---------- 返回顶部 ---------- */
+#backtop{position:fixed;right:16px;bottom:22px;width:42px;height:42px;line-height:40px;text-align:center;
+ background:rgba(138,109,59,.88);color:#fff;border-radius:50%;text-decoration:none;font-size:1.15rem;
+ box-shadow:0 3px 10px rgba(60,45,20,.25);z-index:20;opacity:.85;transition:opacity .2s;}
+#backtop:hover{opacity:1;background:var(--accent);}
+/* ---------- 打印 ---------- */
+@media print{
+ nav.top,.toc,.plates,#backtop,footer,.cover{display:none!important}
+ body{background:#fff;font-size:12pt}
+ .wrap{max-width:100%;padding:0}
+ h1,h2,h3{page-break-after:avoid}
+ figure{break-inside:avoid}
+ a{color:#000;text-decoration:none}
+}
+@media(max-width:600px){h1{font-size:1.35rem}.toc ul{grid-template-columns:1fr 1fr}} 
 </style></head>
 <body>
 <nav class="top"><a class="navlink" href="index.html">← 目录</a>
@@ -301,4 +319,5 @@ footer{margin-top:3.2rem;border-top:1px solid var(--line);padding-top:1rem;color
 <p>《世界摄影史》(第四版中文版)各章详细阐述 · 页码均为中文版书页页码(书页 = PDF 页 − 2) · 图版节选自原书扫描</p>
 <p><a href='index.html' style='color:var(--accent)'>← 上一章</a> · <a href="index.html" style="color:var(--accent)">返回目录</a> · <a href='ch01.html' style='color:var(--accent)'>下一章 →</a></p>
 </footer>
-</div></body></html>
+</div>
+<a href="#top" id="backtop" title="返回顶部">↑</a></body></html>
